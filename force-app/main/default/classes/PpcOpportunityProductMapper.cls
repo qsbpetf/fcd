@@ -308,8 +308,11 @@ public with sharing class PpcOpportunityProductMapper {
      */
     private static List<OpportunityLineItem> mergeDateRanges(List<OpportunityLineItem> items, OpportunityProductMapper.LogData log) {
         Map<String, OpportunityLineItem> itemsByEntitlement = new Map<String, OpportunityLineItem>();
+        Map<String, Long> longestPeriodDaysByEntitlement = new Map<String, Long>();
+
         for (OpportunityLineItem item : items) {
             String key = item.Entitlement_Number__c;
+            Long periodDays = periodDurationDays(item);
             System.debug('*** USING KEY = ' + key);
             if (itemsByEntitlement.containsKey(key)) {
                 OpportunityLineItem existingItem = itemsByEntitlement.get(key);
@@ -334,8 +337,27 @@ public with sharing class PpcOpportunityProductMapper {
                 Date lastDate = (item.License_end_date__c > existingItem.License_end_date__c) ? item.License_end_date__c : existingItem.License_end_date__c;
                 existingItem.License_Start_date__c = firstDate;
                 existingItem.License_end_date__c = lastDate;
+
+                // The sub-period with the longest duration represents the real, dominant
+                // billing term (e.g. Annual). A short proration row (e.g. a few days of
+                // Monthly billing created by a mid-term upgrade) must never win the
+                // label/product for the whole merged line item.
+                if (periodDays > longestPeriodDaysByEntitlement.get(key)) {
+                    existingItem.Additional_Info__c = item.Additional_Info__c;
+                    existingItem.QuoteOriginalProduct__c = item.QuoteOriginalProduct__c;
+                    existingItem.Renewal__c = item.Renewal__c;
+                    existingItem.PricebookEntryId = item.PricebookEntryId;
+                    existingItem.Product2Id = item.Product2Id;
+                    existingItem.AtlassianOfferingKey__c = item.AtlassianOfferingKey__c;
+                    existingItem.AtlassianOffering__r = item.AtlassianOffering__r;
+                    existingItem.PpcLineItemId__c = item.PpcLineItemId__c;
+                    existingItem.Cloud_Site_Name__c = item.Cloud_Site_Name__c;
+                    existingItem.SEN__c = item.SEN__c;
+                    longestPeriodDaysByEntitlement.put(key, periodDays);
+                }
             } else {
                 itemsByEntitlement.put(key, item);
+                longestPeriodDaysByEntitlement.put(key, periodDays);
             }
         }
 
@@ -346,6 +368,18 @@ public with sharing class PpcOpportunityProductMapper {
         }
 
         return itemsByEntitlement.values();
+    }
+
+    /**
+     * Number of days a License period spans - used to decide which sub-period should
+     * supply the descriptive/reference fields when mergeDateRanges() combines multiple
+     * billing sub-periods of the same entitlement into a single OpportunityLineItem.
+     */
+    private static Long periodDurationDays(OpportunityLineItem item) {
+        if (item.License_Start_date__c == null || item.License_end_date__c == null) {
+            return 0;
+        }
+        return item.License_Start_date__c.daysBetween(item.License_end_date__c);
     }
 
     /**

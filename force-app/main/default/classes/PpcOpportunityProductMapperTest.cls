@@ -73,6 +73,65 @@ private class PpcOpportunityProductMapperTest {
     }
 
     @IsTest
+    static void testMapProductsFromQuoteMonthlyToAnnualUpgradeKeepsAnnualLabel() {
+        setup();
+
+        PPC_InvoiceAutoImportSettings__c settings = PPC_InvoiceAutoImportSettings__c.getOrgDefaults();
+        settings.MergeDateRanges__c = true;
+        upsert settings;
+
+        PpcOpportunityProductMapper instance = PpcOpportunityProductMapper.getInstance();
+
+        PortalCommerceApiQuotes.QuoteInfo quoteInfo = new PortalCommerceApiQuotes.QuoteInfo();
+        quoteInfo.quoteNumber = 'QT-TEST-001';
+        quoteInfo.upcomingBills = new PortalCommerceApiQuotes.BillItem();
+        quoteInfo.upcomingBills.lines = new List<PortalCommerceApiQuotes.BillLineItem>();
+
+        // Short Monthly proration row created by a mid-term upgrade - appears FIRST,
+        // same order as in the real Atlassian API response.
+        PortalCommerceApiQuotes.BillLineItem monthlyLine = new PortalCommerceApiQuotes.BillLineItem();
+        monthlyLine.description = 'Unmapped Test Product, Monthly, Standard (USD, Default)';
+        monthlyLine.entSlug = 'E-TEST-0001';
+        monthlyLine.quantity = 200;
+        monthlyLine.subTotal = 26308;
+        monthlyLine.period = new PortalCommerceApiQuotes.PeriodType();
+        monthlyLine.period.startsAt = Datetime.newInstanceGmt(2026, 10, 15).getTime();
+        monthlyLine.period.endsAt = Datetime.newInstanceGmt(2026, 10, 24).getTime(); // 9 days
+        quoteInfo.upcomingBills.lines.add(monthlyLine);
+
+        // Full Annual period row for the same entitlement - appears AFTER the proration.
+        PortalCommerceApiQuotes.BillLineItem annualLine = new PortalCommerceApiQuotes.BillLineItem();
+        annualLine.description = 'Unmapped Test Product, Annual, Standard (USD, Default)';
+        annualLine.entSlug = 'E-TEST-0001';
+        annualLine.quantity = 200;
+        annualLine.subTotal = 1172307;
+        annualLine.period = new PortalCommerceApiQuotes.PeriodType();
+        annualLine.period.startsAt = Datetime.newInstanceGmt(2026, 10, 24).getTime();
+        annualLine.period.endsAt = Datetime.newInstanceGmt(2027, 10, 15).getTime(); // 356 days
+        quoteInfo.upcomingBills.lines.add(annualLine);
+
+        Account acc = TestDataFactory.getAccount('Finland', 'EUR');
+        insert acc;
+
+        Opportunity opp = TestDataFactory.getOpp(acc.Id, 'EUR');
+        opp.Pricebook2Id = Test.getStandardPricebookId();
+        insert opp;
+
+        Double conversionFactor = 1.0;
+        OpportunityProductMapper.LogData logData = new OpportunityProductMapper.LogData();
+
+        Test.startTest();
+        List<OpportunityLineItem> merged = instance.mapProducts(quoteInfo, opp, conversionFactor, logData, true);
+        Test.stopTest();
+
+        System.assertEquals(1, merged.size(), 'Monthly and Annual sub-periods of the same entitlement should merge into a single line item');
+        System.assertEquals('Unmapped Test Product, Annual, Standard (USD, Default)', merged[0].Additional_Info__c,
+            'The merged line item should be labelled after the dominant (Annual) period, not the short Monthly proration');
+        System.assertEquals(Date.newInstance(2026, 10, 15), merged[0].License_Start_date__c);
+        System.assertEquals(Date.newInstance(2027, 10, 15), merged[0].License_end_date__c);
+    }
+
+    @IsTest
     static void testMapProductsFromInvoiceSuccessful() {
         setup();
 
