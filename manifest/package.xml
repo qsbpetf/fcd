@@ -157,6 +157,7 @@
         <members>PortalProductToSalesforceMapping.Product_026</members>
         <members>PortalProductToSalesforceMapping.Product_027</members>
         <members>PpcProductToSalesforceMapping.Default_001</members>
+        <members>PpcProductToSalesforceMapping.Default_002</members>
         <members>PpcProductToSalesforceMapping.Product_001</members>
         <members>PpcProductToSalesforceMapping.Product_002</members>
         <members>PpcProductToSalesforceMapping.Product_003</members>
@@ -222,6 +223,8 @@
         <members>PpcProductToSalesforceMapping.Product_065</members>
         <members>PpcProductToSalesforceMapping.Product_066</members>
         <members>PpcProductToSalesforceMapping.Product_067</members>
+        <members>PpcProductToSalesforceMapping.Product_073</members>
+        <members>PpcProductToSalesforceMapping.Product_74</members>
         <members>Quote_Default_Text.Quote_Default_English</members>
         <members>Quote_Default_Text.Quote_Default_Finnish</members>
         <members>Quote_Default_Text.Quote_Default_German</members>
