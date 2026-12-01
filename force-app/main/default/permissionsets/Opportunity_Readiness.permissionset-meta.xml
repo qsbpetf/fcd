@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses>
+        <apexClass>OpportunityReadinessController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <description>Lets sales users run the Close readiness panel and the missing-fields window on Opportunity. Grants access to the controller the Lightning components call.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Opportunity Readiness</label>
+</PermissionSet>

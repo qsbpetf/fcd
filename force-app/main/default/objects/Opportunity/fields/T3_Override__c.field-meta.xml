@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>T3_Override__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Check this box to override the T3 attainment amount. Available for authorised personnel only.</inlineHelpText>
+    <label>T3 Override</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

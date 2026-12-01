@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>US_Managed_by_UK__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Temporary Q4 2026 – US opps handled by UK AMs. Excluded from UK forecast/reports. Set by admin only</description>
+    <label>US Managed by UK</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

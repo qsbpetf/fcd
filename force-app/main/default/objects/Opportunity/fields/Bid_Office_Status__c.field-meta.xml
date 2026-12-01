@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Bid_Office_Status__c</fullName>
+    <label>Bid Office Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Awaiting Commercial Review</fullName>
+                <default>true</default>
+                <label>Awaiting Commercial Review</label>
+            </value>
+            <value>
+                <fullName>Blocked: Awaiting Clarifications</fullName>
+                <default>false</default>
+                <label>Blocked: Awaiting Clarifications</label>
+            </value>
+            <value>
+                <fullName>Blocked: Awaiting PO</fullName>
+                <default>false</default>
+                <label>Blocked: Awaiting PO</label>
+            </value>
+            <value>
+                <fullName>Blocked: Awaiting SOW</fullName>
+                <default>false</default>
+                <label>Blocked: Awaiting SOW</label>
+            </value>
+            <value>
+                <fullName>Blocked: Customer Issue</fullName>
+                <default>false</default>
+                <label>Blocked: Customer Issue</label>
+            </value>
+            <value>
+                <fullName>Blocked: Rejected by PMO</fullName>
+                <default>false</default>
+                <label>Blocked: Rejected by PMO</label>
+            </value>
+            <value>
+                <fullName>Ready to Schedule</fullName>
+                <default>false</default>
+                <label>Ready to Schedule</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Order_Method__c</fullName>
+    <inlineHelpText>Email Confirm - please ask your client to sign quote template &apos;PDF with Signature&apos;</inlineHelpText>
+    <label>Order Method</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>PO</fullName>
+                <default>false</default>
+                <label>PO</label>
+            </value>
+            <value>
+                <fullName>Credit Card</fullName>
+                <default>false</default>
+                <label>Credit Card</label>
+            </value>
+            <value>
+                <fullName>Signed Contract/SOW/Email Confirm</fullName>
+                <default>false</default>
+                <label>Signed Contract/SOW/Email Confirm</label>
+            </value>
+            <value>
+                <fullName>Cheque / Check</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Cheque / Check</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

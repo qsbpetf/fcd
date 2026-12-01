@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Review_Upgrade_Purchasing__c</fullName>
+    <formula>(ISPICKVAL(StageName,&quot;Closed won - awaiting approval&quot;)  ||  ISPICKVAL(StageName,&quot;Order&quot;))  &amp;&amp; 
+ DC_Cloud_Upgrades__c = True  &amp;&amp; 
+ SyncedQuote.Renewal_Quote_Reminder_Date__c &lt; TODAY()
+ &amp;&amp;  Full_License_Sent__c = FALSE
+ &amp;&amp; Deal_reg_posted_to_netsuite__c = FALSE</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Review Upgrade Purchasing</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

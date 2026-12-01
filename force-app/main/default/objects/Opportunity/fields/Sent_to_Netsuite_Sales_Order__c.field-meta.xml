@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sent_to_Netsuite_Sales_Order__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Checked by Salesforce when the Sales Order is created in NetSuite: by Create_Order_from_Opportunity_1 (1 min after Stage = Order, if NetSuite Order Number exists) or by Opportunity_NetSuite_Sync_Status (when the Order Number arrives while Stage = Order). The Celigo Opp flow only picks up Opps where this is unchecked. Uncheck to re-send. Mixed Opp project</description>
+    <inlineHelpText>Checked automatically when the Sales Order has been created in NetSuite. Finance can uncheck it to send the Sales Order again.</inlineHelpText>
+    <label>Sent to Netsuite (Sales Order)</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Net_Revenue__c</fullName>
+    <formula>If (
+OR(ISPICKVAL( Account.CV_Subsidiary__c ,&quot;UK&quot;), ISPICKVAL(Account.CV_Subsidiary__c,&quot;US&quot;)),
+ Total_Amount_Services_Final__c +  Total_Margin_Licences_Final__c ,
+
+If (CloseDate &gt;= DATE(2024,07,01) ,
+Total_Amount_Services_Final__c +  Total_Margin_Licences_Final__c  , 0))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total Net Bookings</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

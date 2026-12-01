@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Full_Refund_Initiated__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Check box if you have initiated or completed a full refund of the licenses on this opp, and attach confirmation.</description>
+    <inlineHelpText>Check box if you have initiated or completed a full refund of the licenses on this opp, and attach confirmation.</inlineHelpText>
+    <label>Full Refund Initiated</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

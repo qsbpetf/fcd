@@ -7,13 +7,10 @@
     <columns>LEAD.COMPANY</columns>
     <columns>LEAD.STATUS</columns>
     <columns>What_challenge_do_you_want_to_solve__c</columns>
-    <columns>What_is_your_role_in_the_company__c</columns>
     <columns>Most_support_needed_with_solution_vendor__c</columns>
-    <columns>How_happy_are_you_with_current_solution__c</columns>
     <columns>What_is_your_project_schedule__c</columns>
     <columns>What_is_the_status_of_your_business_case__c</columns>
     <columns>How_mature_are_your_Agile_practices__c</columns>
-    <columns>How_mature_are_your_DevOps_practices__c</columns>
     <columns>CORE.USERS.ALIAS</columns>
     <filterScope>Everything</filterScope>
     <filters>
@@ -36,10 +33,6 @@
     </filters>
     <filters>
         <field>What_challenge_do_you_want_to_solve__c</field>
-        <operation>notContain</operation>
-    </filters>
-    <filters>
-        <field>What_is_your_role_in_the_company__c</field>
         <operation>notContain</operation>
     </filters>
     <filters>

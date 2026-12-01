@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Allows correcting Account Owner at Close after it has been set. Bypasses the write-once validation rule on Opportunity. Admin/RevOps only</description>
+    <isLicensed>false</isLicensed>
+    <label>Account_Owner_at_Close_Override</label>
+</CustomPermission>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>T1_Split_Check__c</fullName>
+    <formula>IF( ISPICKVAL(T1_Opp__c,&quot;Yes&quot;) &amp;&amp; 
+NOT(ISBLANK(Split_Owners_T1__c)) &amp;&amp;
+CONTAINS(Split_Owners_T1__c, Opportunity_Owner_Name__c) &amp;&amp;
+CONTAINS(Split_Owners_T1__c, Account_Owner_Name__c ) , TRUE , FALSE)
+
+ || 
+
+IF(NOT(ISPICKVAL(T1_Opp__c,&quot;Yes&quot;)) 
+&amp;&amp; ISBLANK(Split_Owners_T1__c)
+ , TRUE , FALSE)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>T1 Split Check</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

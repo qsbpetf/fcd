@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Manager_s_Forecast_Judgement__c</fullName>
+    <description>Track bookings forecasting and pipeline quality</description>
+    <label>Manager&apos;s Forecast Judgement</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>OUT</fullName>
+                <default>false</default>
+                <label>OUT</label>
+            </value>
+            <value>
+                <fullName>UP-</fullName>
+                <default>true</default>
+                <label>UP-</label>
+            </value>
+            <value>
+                <fullName>UP+</fullName>
+                <default>false</default>
+                <label>UP+</label>
+            </value>
+            <value>
+                <fullName>IN</fullName>
+                <default>false</default>
+                <label>IN</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

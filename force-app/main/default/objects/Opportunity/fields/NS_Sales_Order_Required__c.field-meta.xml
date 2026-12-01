@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NS_Sales_Order_Required__c</fullName>
+    <description>Formula. Checked when the Opportunity has License amount (Total_Amount_Licences__c &gt; 0), or when it has no services at all (keeps the previous default to Sales Order). Used by the Celigo Opp flow to decide if a NetSuite Sales Order is needed. Mixed Opp project,</description>
+    <formula>Total_Amount_Licences__c &gt; 0 || NOT(NS_Project_Required__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Checked automatically when the Opportunity has license products. These lines are sent to NetSuite as a Sales Order.</inlineHelpText>
+    <label>NS Sales Order Required</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

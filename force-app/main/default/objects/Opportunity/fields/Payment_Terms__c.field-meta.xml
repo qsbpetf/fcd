@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Payment_Terms__c</fullName>
+    <inlineHelpText>License opps will inherit the &quot;License Payment Terms&quot; from the Finance tab of the Account if there are any; otherwise the opp inherits the &quot;Payment Terms&quot; from the account. Non-sales users can manually override this picklist by checking &quot;Manual Payment Terms&quot;.</inlineHelpText>
+    <label>Payment Terms</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetName>Payment_Terms_No_Default</valueSetName>
+    </valueSet>
+</CustomField>

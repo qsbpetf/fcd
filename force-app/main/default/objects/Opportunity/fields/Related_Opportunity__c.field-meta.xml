@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Related_Opportunity__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Relate opportunities to track if an opportunity was influenced by other opportunities.</description>
+    <inlineHelpText>Add an opportunity which lead to/influenced this opportunity.</inlineHelpText>
+    <label>Related Opportunity</label>
+    <referenceTo>Opportunity</referenceTo>
+    <relationshipLabel>Related Opportunities</relationshipLabel>
+    <relationshipName>Opportunities</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

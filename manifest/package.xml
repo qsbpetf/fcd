@@ -30,9 +30,434 @@
     </types>
     <types>
         <members>Account.AutoInvoiceImport__c</members>
+        <members>Opportunity.AT_quote_expiry__c</members>
+        <members>Opportunity.AT_quote_expiry_formula_Text__c</members>
+        <members>Opportunity.AT_quote_expiry_formula__c</members>
+        <members>Opportunity.AT_quote_expiry_formula_override__c</members>
+        <members>Opportunity.Account_18_ID__c</members>
+        <members>Opportunity.Account_ID_for_dynamicReport__c</members>
+        <members>Opportunity.Account_Owner_Name__c</members>
+        <members>Opportunity.Account_Owner_at_Close__c</members>
+        <members>Opportunity.Account_Purchasing_Status__c</members>
+        <members>Opportunity.Account_name__c</members>
+        <members>Opportunity.Accounts_Team_Comments__c</members>
+        <members>Opportunity.Additional__c</members>
+        <members>Opportunity.Age__c</members>
+        <members>Opportunity.Age_of_Account__c</members>
+        <members>Opportunity.AgileDay_Opportunity_URL__c</members>
+        <members>Opportunity.Agileday_Project_Id__c</members>
+        <members>Opportunity.Agileday_Project_Link__c</members>
+        <members>Opportunity.Anglo_1st_Quote_or_Qwilr_Date__c</members>
+        <members>Opportunity.AnnualContractValueInclPVR__c</members>
+        <members>Opportunity.Annual_Contract_Value__c</members>
+        <members>Opportunity.Approval_Status__c</members>
+        <members>Opportunity.Atlassian_AT_Quote_Tech_Contact__c</members>
+        <members>Opportunity.Atlassian_AT_Quote_amount__c</members>
+        <members>Opportunity.Atlassian_AT_Quote_ref__c</members>
+        <members>Opportunity.Atlassian_Cloud_Core_Value__c</members>
+        <members>Opportunity.Atlassian_DC_Products__c</members>
+        <members>Opportunity.Atlassian_DF_Request_Amount__c</members>
+        <members>Opportunity.Atlassian_DF_Request_ID__c</members>
+        <members>Opportunity.Atlassian_DR_additional_info__c</members>
+        <members>Opportunity.Atlassian_Deal_Reg__c</members>
+        <members>Opportunity.Atlassian_Jira_Align_Products__c</members>
+        <members>Opportunity.Atlassian_PVR_Rebate_Currency__c</members>
+        <members>Opportunity.Atlassian_PVR_Rebate__c</members>
+        <members>Opportunity.Atlassian_PVR__c</members>
+        <members>Opportunity.Atlassian_Payment_link__c</members>
+        <members>Opportunity.Atlassian_Quote_PDF_link__c</members>
+        <members>Opportunity.Atlassian_Ticket_Ref__c</members>
+        <members>Opportunity.Atlassian_deal_reg_linkage__c</members>
+        <members>Opportunity.Atlassian_deal_reg_status__c</members>
+        <members>Opportunity.Audit__c</members>
+        <members>Opportunity.Auto_Renewal_Automation__c</members>
+        <members>Opportunity.Auto_Renewal_Date__c</members>
+        <members>Opportunity.Auto_Renewal__c</members>
+        <members>Opportunity.Bid_Office_Status_Comments__c</members>
+        <members>Opportunity.Bid_Office_Status__c</members>
+        <members>Opportunity.Billing_Arrangement__c</members>
+        <members>Opportunity.CRM_Migration__c</members>
+        <members>Opportunity.CSM_from_Account__c</members>
+        <members>Opportunity.CV_Comments__c</members>
+        <members>Opportunity.CV_Subsiduary__c</members>
+        <members>Opportunity.Champion__c</members>
+        <members>Opportunity.Changed_to_Closed_Lost__c</members>
+        <members>Opportunity.Changed_to_Closing__c</members>
+        <members>Opportunity.Changed_to_Develop_Solution__c</members>
+        <members>Opportunity.Changed_to_Evaluate__c</members>
+        <members>Opportunity.Changed_to_Expore__c</members>
+        <members>Opportunity.Changed_to_Identify_Needs__c</members>
+        <members>Opportunity.Changed_to_Justify__c</members>
+        <members>Opportunity.Changed_to_Order__c</members>
+        <members>Opportunity.Charge_based_project_migration__c</members>
+        <members>Opportunity.Checkbox_Stage_Changed_to_ClosedWon__c</members>
+        <members>Opportunity.CloseDateYEARtext__c</members>
+        <members>Opportunity.CloseDateYear__c</members>
+        <members>Opportunity.Close_date_FY__c</members>
+        <members>Opportunity.Closed_Date_Validation__c</members>
+        <members>Opportunity.Closed_From_Task__c</members>
+        <members>Opportunity.Closed_Lost_type__c</members>
+        <members>Opportunity.Closed_date_changed_after_closed_won__c</members>
+        <members>Opportunity.Cloud_Core_New_Buy_Price__c</members>
+        <members>Opportunity.Cloud_Core_Upgrade_Buy_Price__c</members>
+        <members>Opportunity.Cloud_License_Deal_Reg_Qualification__c</members>
+        <members>Opportunity.Co_sell_Type__c</members>
+        <members>Opportunity.Commit_Opp_Sales_MANAGER__c</members>
+        <members>Opportunity.Competition__c</members>
+        <members>Opportunity.Confluence_Link__c</members>
+        <members>Opportunity.Consultant_s_Allocated__c</members>
+        <members>Opportunity.Contact_Roles_Contact_18_ID__c</members>
+        <members>Opportunity.Contract_Drive_Folder_url__c</members>
+        <members>Opportunity.Contracts__c</members>
+        <members>Opportunity.Conversation_Overview_2__c</members>
+        <members>Opportunity.Conversation_Overview__c</members>
+        <members>Opportunity.Converted_From_Lead_ID__c</members>
+        <members>Opportunity.Create_Month__c</members>
+        <members>Opportunity.Created_Date_2__c</members>
+        <members>Opportunity.Created_Time__c</members>
+        <members>Opportunity.Customer_Invoicing_Contact__c</members>
+        <members>Opportunity.Customer_PO_Number__c</members>
+        <members>Opportunity.Customer_Success_Manager__c</members>
+        <members>Opportunity.DC_Cloud_Upgrades__c</members>
+        <members>Opportunity.DC_Core_Upgrade_Buy_Price__c</members>
+        <members>Opportunity.DC_Eligibility_Status_Date__c</members>
+        <members>Opportunity.DC_Eligibility_Status__c</members>
+        <members>Opportunity.DC_License_Deal_Reg_Qualification__c</members>
+        <members>Opportunity.Date_Changed_to_Closed_won__c</members>
+        <members>Opportunity.Date_First_Quoted__c</members>
+        <members>Opportunity.Date_Last_Offer_Sent__c</members>
+        <members>Opportunity.Date_License_Opp_Reviewed_by_Owner__c</members>
+        <members>Opportunity.Date_Offer_Sent__c</members>
+        <members>Opportunity.Date_Sent_to_Netsuite__c</members>
+        <members>Opportunity.Days_Between_Close_Project_Start_Date__c</members>
+        <members>Opportunity.Days_License_Opp_Not_Touched__c</members>
+        <members>Opportunity.Days_from_Close_Date__c</members>
+        <members>Opportunity.Days_to_Close__c</members>
+        <members>Opportunity.Days_to_Quote__c</members>
+        <members>Opportunity.Days_to_Synced_Quote_Renewal_Date__c</members>
+        <members>Opportunity.Deal_Reg_Approval_ID__c</members>
+        <members>Opportunity.Deal_Reg_Approved_Date__c</members>
+        <members>Opportunity.Deal_Reg_Date__c</members>
+        <members>Opportunity.Deal_Reg_Expiry_Date__c</members>
+        <members>Opportunity.Deal_Reg_Notes__c</members>
+        <members>Opportunity.Deal_Reg_Opp_Description_Long__c</members>
+        <members>Opportunity.Deal_Reg_Opp_Description_Short__c</members>
+        <members>Opportunity.Deal_Reg_Rebate_Estimate_USD__c</members>
+        <members>Opportunity.Deal_Reg_Rebate_Paid_Date__c</members>
+        <members>Opportunity.Deal_Reg_Rebate_Value_Currency__c</members>
+        <members>Opportunity.Deal_Reg_Rebate_Value__c</members>
+        <members>Opportunity.Deal_Reg_Refs__c</members>
+        <members>Opportunity.Deal_Reg_Type__c</members>
+        <members>Opportunity.Deal_Reg__c</members>
+        <members>Opportunity.Deal_reg_posted_to_netsuite__c</members>
+        <members>Opportunity.Decision_Criteria__c</members>
+        <members>Opportunity.Decision_Process__c</members>
+        <members>Opportunity.Delivery_Owner_Txt__c</members>
+        <members>Opportunity.Delivery_Owner__c</members>
+        <members>Opportunity.Description_TextFormula__c</members>
+        <members>Opportunity.Economic_Buyer__c</members>
+        <members>Opportunity.Eficode_Subsidiary_Picklist__c</members>
+        <members>Opportunity.End_Dates__c</members>
+        <members>Opportunity.End_User__c</members>
+        <members>Opportunity.Estimate_Consulting_Revenue__c</members>
+        <members>Opportunity.Estimate_Licensing_GP__c</members>
+        <members>Opportunity.Estimate_Licensing_Revenue__c</members>
+        <members>Opportunity.Estimate_Managed_Service_Revenue__c</members>
+        <members>Opportunity.Estimate_Total_Revenue__c</members>
+        <members>Opportunity.Exchange_Rate_from_Products__c</members>
+        <members>Opportunity.Expenses_billable_to_customer__c</members>
+        <members>Opportunity.Extension_Sent_to_Netsuite__c</members>
+        <members>Opportunity.FI_Agreement_Identifier_Number__c</members>
+        <members>Opportunity.FX_Rate_Override__c</members>
+        <members>Opportunity.Finance_Review_Status__c</members>
+        <members>Opportunity.First_Order_Date__c</members>
+        <members>Opportunity.Fiscal_Period__c</members>
+        <members>Opportunity.Fixed_Price_Hours_Estimate__c</members>
+        <members>Opportunity.Forecast_Exclusion__c</members>
+        <members>Opportunity.Full_License_Purchased_By__c</members>
+        <members>Opportunity.Full_License_Sent_Date__c</members>
+        <members>Opportunity.Full_License_Sent__c</members>
+        <members>Opportunity.Full_Refund_Initiated__c</members>
+        <members>Opportunity.Furthest_Stage_Reached__c</members>
+        <members>Opportunity.GCLID__c</members>
+        <members>Opportunity.Hansel_Sale__c</members>
+        <members>Opportunity.Has_Contact_Role__c</members>
+        <members>Opportunity.Has_activities__c</members>
+        <members>Opportunity.Has_been_quoted__c</members>
+        <members>Opportunity.Highest_Discount__c</members>
+        <members>Opportunity.Hosting_Products__c</members>
+        <members>Opportunity.How_can_Microsoft_help__c</members>
+        <members>Opportunity.Hubspot_Import__c</members>
+        <members>Opportunity.Identify_Pain__c</members>
         <members>Opportunity.ImportedInvoiceNumber__c</members>
+        <members>Opportunity.Inbound_Campaign_Allocation__c</members>
+        <members>Opportunity.Include_Hour_List_on_Invoice__c</members>
+        <members>Opportunity.Invoice_contact_1__c</members>
+        <members>Opportunity.Invoice_contact_2__c</members>
+        <members>Opportunity.Invoice_contact_3__c</members>
+        <members>Opportunity.Invoicing_Partner__c</members>
+        <members>Opportunity.Is_Approved__c</members>
+        <members>Opportunity.Is_First_Opp_Won__c</members>
+        <members>Opportunity.Jira_Issue_Key__c</members>
+        <members>Opportunity.Jira_Issue_Requested_On__c</members>
+        <members>Opportunity.KAM_Plan__c</members>
+        <members>Opportunity.LID__LinkedIn_Company_Id__c</members>
+        <members>Opportunity.Large_Duplicates__c</members>
+        <members>Opportunity.Latest_Next_Step__c</members>
+        <members>Opportunity.Latest_Renewal_Chaser_Sent_Date__c</members>
+        <members>Opportunity.Launch_Estimates_Flows__c</members>
+        <members>Opportunity.Launch_Opportunity_Flow__c</members>
+        <members>Opportunity.Launch_Quotas_Flows__c</members>
+        <members>Opportunity.LicenseRenewalandGrowthManager__c</members>
+        <members>Opportunity.License_Deal_Reg_Refs__c</members>
+        <members>Opportunity.License_Deal_Reg_Status_Internal__c</members>
+        <members>Opportunity.License_Deal_Reg_Status__c</members>
+        <members>Opportunity.License_Instructions__c</members>
+        <members>Opportunity.License_Margin__c</members>
+        <members>Opportunity.License_Quote_Sent_By__c</members>
+        <members>Opportunity.License_Refund_Date__c</members>
+        <members>Opportunity.License_Renewal_Contact_Name__c</members>
+        <members>Opportunity.License_Renewal_Contact__c</members>
+        <members>Opportunity.License_Renewal_Contact_email__c</members>
+        <members>Opportunity.License_Term_End__c</members>
+        <members>Opportunity.License_Term_Start__c</members>
+        <members>Opportunity.Link_to_the_deal_reg__c</members>
+        <members>Opportunity.Loss_Reason__c</members>
+        <members>Opportunity.MSA_Close_Override__c</members>
+        <members>Opportunity.MSA_Signed__c</members>
+        <members>Opportunity.MSAsigned__c</members>
+        <members>Opportunity.Manager_s_Forecast_Judgement__c</members>
+        <members>Opportunity.Manual_Payment_Terms__c</members>
+        <members>Opportunity.Margin_Error__c</members>
+        <members>Opportunity.Memo_to_Show_on_Invoice__c</members>
+        <members>Opportunity.Memo_to_show_on_invoice_2_CH_Only__c</members>
+        <members>Opportunity.Metrics__c</members>
+        <members>Opportunity.Microsoft_CRM_Identifier__c</members>
         <members>Opportunity.Monthly_Cloud_Opp__c</members>
+        <members>Opportunity.NS_Project_Required__c</members>
+        <members>Opportunity.NS_Sales_Order_Required__c</members>
+        <members>Opportunity.Nb_Atlassian_Products__c</members>
+        <members>Opportunity.Nb_of_DC_Cloud_Upgrades__c</members>
+        <members>Opportunity.Nb_of_Quotes__c</members>
+        <members>Opportunity.Nb_quotes_subject_to_reminder__c</members>
+        <members>Opportunity.NetSuite_Project_Number_IO__c</members>
+        <members>Opportunity.NetSuite_Project_Record_IO__c</members>
+        <members>Opportunity.Net_Revenue_Forecast__c</members>
+        <members>Opportunity.Net_Revenue__c</members>
+        <members>Opportunity.Net_Revenue_before_discount__c</members>
+        <members>Opportunity.Netsuite_Record_Type__c</members>
+        <members>Opportunity.New_Line_Count__c</members>
+        <members>Opportunity.New_or_Extension__c</members>
+        <members>Opportunity.Next_Step2__c</members>
+        <members>Opportunity.Next_What_Is_Happening_NEXT_On_Your_Opp__c</members>
+        <members>Opportunity.Non_AI__c</members>
+        <members>Opportunity.Non_Atlassian_Quote_amount__c</members>
+        <members>Opportunity.Number_of_Completed_Tasks__c</members>
+        <members>Opportunity.Number_of_Open_Tasks__c</members>
+        <members>Opportunity.Number_of_Product__c</members>
+        <members>Opportunity.On_Hold_Reason__c</members>
+        <members>Opportunity.On_Hold__c</members>
+        <members>Opportunity.Opp_Closed_Month__c</members>
+        <members>Opportunity.Opp_Source_Comments__c</members>
+        <members>Opportunity.Opp_lines_sent_to_NS__c</members>
+        <members>Opportunity.Opp_subject_to_reminder__c</members>
+        <members>Opportunity.Opportunity_18_ID__c</members>
+        <members>Opportunity.Opportunity_Billing_City__c</members>
+        <members>Opportunity.Opportunity_Billing_Street__c</members>
+        <members>Opportunity.Opportunity_Billing_Zip_Postal_Code__c</members>
+        <members>Opportunity.Opportunity_Country__c</members>
+        <members>Opportunity.Opportunity_Currency_F__c</members>
+        <members>Opportunity.Opportunity_Owner_Name__c</members>
+        <members>Opportunity.Opportunity_Owner__c</members>
+        <members>Opportunity.Opportunity_Reference__c</members>
+        <members>Opportunity.Opportunity_Source__c</members>
+        <members>Opportunity.Opportunity_Subsidiary__c</members>
+        <members>Opportunity.Opportunity_Team_Names__c</members>
+        <members>Opportunity.Opportunity_Team_Roles__c</members>
+        <members>Opportunity.Opportunity_current_Stage_Duration__c</members>
+        <members>Opportunity.Opportunity_link__c</members>
+        <members>Opportunity.Order_Method_NS_ID__c</members>
+        <members>Opportunity.Order_Method__c</members>
+        <members>Opportunity.Original_Campaign_Source_Opp__c</members>
+        <members>Opportunity.Original_Created_Date__c</members>
+        <members>Opportunity.Other_Loss_reason__c</members>
+        <members>Opportunity.Owner_ID__c</members>
+        <members>Opportunity.PS_Products__c</members>
+        <members>Opportunity.PVR_Date__c</members>
+        <members>Opportunity.PVR_Rebate_Estimation__c</members>
+        <members>Opportunity.PVR_Status__c</members>
+        <members>Opportunity.Paper_Process__c</members>
+        <members>Opportunity.Partial_Refund_Initiated__c</members>
+        <members>Opportunity.Partner_Role__c</members>
+        <members>Opportunity.Payment_Terms__c</members>
+        <members>Opportunity.Planned_Purchase_AT_Expiry__c</members>
+        <members>Opportunity.Planned_Purchase_Date__c</members>
         <members>Opportunity.PpcQuoteImportResult__c</members>
+        <members>Opportunity.Pre_Sales_Deal_Reg_Refs__c</members>
+        <members>Opportunity.Pre_Sales_Deal_Reg_Status__c</members>
+        <members>Opportunity.Presales_Responsible__c</members>
+        <members>Opportunity.Pricebook_Name__c</members>
+        <members>Opportunity.Primary_Campaign_Source_TextFormula__c</members>
+        <members>Opportunity.Primary_Campaign_Source__c</members>
+        <members>Opportunity.Primary_Contact_ID__c</members>
+        <members>Opportunity.Primary_Contact__c</members>
+        <members>Opportunity.Product_Names_Declarative__c</members>
+        <members>Opportunity.Project_Delivery_Owner__c</members>
+        <members>Opportunity.Project_End_Date__c</members>
+        <members>Opportunity.Project_Start_Date_From_Project__c</members>
+        <members>Opportunity.Project_Start_Date__c</members>
+        <members>Opportunity.Project_Status__c</members>
+        <members>Opportunity.Project_Type__c</members>
+        <members>Opportunity.Purchase_Notification_Contact_Email__c</members>
+        <members>Opportunity.Purchase_Notification_Contact__c</members>
+        <members>Opportunity.Purchase_on_PO__c</members>
+        <members>Opportunity.Purchasing_Comments__c</members>
+        <members>Opportunity.Quota_Update_Allowed__c</members>
+        <members>Opportunity.Quote_Language__c</members>
+        <members>Opportunity.Quote_introduction__c</members>
+        <members>Opportunity.Quote_remarks__c</members>
+        <members>Opportunity.Quotes__c</members>
+        <members>Opportunity.Qwilr_Proposal_Date__c</members>
+        <members>Opportunity.Qwilr_Proposal_Link__c</members>
+        <members>Opportunity.Qwilr_Proposal__c</members>
+        <members>Opportunity.Referral_Identifier__c</members>
+        <members>Opportunity.Referral_Link__c</members>
+        <members>Opportunity.Referral_Program__c</members>
+        <members>Opportunity.Referral_visible_to_Microsoft_sellers__c</members>
+        <members>Opportunity.Registered__c</members>
+        <members>Opportunity.Related_Campaign_Name__c</members>
+        <members>Opportunity.Related_Opportunity__c</members>
+        <members>Opportunity.Related_Project__c</members>
+        <members>Opportunity.Renewal_Line_Count__c</members>
+        <members>Opportunity.Renewal_Opportunity__c</members>
+        <members>Opportunity.Renewal_Status__c</members>
+        <members>Opportunity.Revenue_Types_Declarative__c</members>
+        <members>Opportunity.Review_Upgrade_Purchasing__c</members>
+        <members>Opportunity.Roll_Up_Consulting_producs__c</members>
+        <members>Opportunity.Roll_Up_Services_Products__c</members>
+        <members>Opportunity.Roll_up_Licensing_products__c</members>
+        <members>Opportunity.Run_RollUps__c</members>
+        <members>Opportunity.Run_Splits_Flow__c</members>
+        <members>Opportunity.SF_Opp_ID_Celigo__c</members>
+        <members>Opportunity.Sales_Opp_Source_Created_from_case__c</members>
+        <members>Opportunity.Sales_Support_Required__c</members>
+        <members>Opportunity.Second_opp_owner__c</members>
+        <members>Opportunity.Sent_to_NetSuite_Project__c</members>
+        <members>Opportunity.Sent_to_Netsuite_Sales_Order__c</members>
+        <members>Opportunity.Sent_to_Netsuite__c</members>
+        <members>Opportunity.Service_Registration_ID__c</members>
+        <members>Opportunity.Service_Registration_Solution_Domain__c</members>
+        <members>Opportunity.Services_Deal_Reg_Refs__c</members>
+        <members>Opportunity.Services_Deal_Reg_Status__c</members>
+        <members>Opportunity.Services_Sales_Type__c</members>
+        <members>Opportunity.Services_in_Portfolio__c</members>
+        <members>Opportunity.Solution_Area__c</members>
+        <members>Opportunity.Solution_Count__c</members>
+        <members>Opportunity.Solution_Play__c</members>
+        <members>Opportunity.Special_Instructions_to_Accounts__c</members>
+        <members>Opportunity.Split_Owners_T1__c</members>
+        <members>Opportunity.Split_Owners_T2__c</members>
+        <members>Opportunity.Split_Owners_T3__c</members>
+        <members>Opportunity.Stage_Lost_At__c</members>
+        <members>Opportunity.Stage_Won_At__c</members>
+        <members>Opportunity.Sum_of_Core_DC_Buy_Price__c</members>
+        <members>Opportunity.Sum_of_Qualifying_Cloud__c</members>
+        <members>Opportunity.Sum_of_Qualifying_DC__c</members>
+        <members>Opportunity.Support_Products__c</members>
+        <members>Opportunity.Sync_With_Partner_Center__c</members>
+        <members>Opportunity.Synced_Quote_Contact_Email_Address__c</members>
+        <members>Opportunity.Synced_Quote_Created_Date_Text__c</members>
+        <members>Opportunity.Synced_Quote_Days_from_synced_date__c</members>
+        <members>Opportunity.Synced_Quote_Expiration_Date_Text__c</members>
+        <members>Opportunity.Synced_Quote_Number__c</members>
+        <members>Opportunity.Synced_Quote_Products_reminder__c</members>
+        <members>Opportunity.Synced_Quote_Renewal_Quote_Reminder_Date__c</members>
+        <members>Opportunity.Synced_Quote_Renewal_Reminder_Date_Text__c</members>
+        <members>Opportunity.Synced_Quote_Turn_Off_Reminders__c</members>
+        <members>Opportunity.T1_Opp_Error__c</members>
+        <members>Opportunity.T1_Opp__c</members>
+        <members>Opportunity.T1_Split_Check__c</members>
+        <members>Opportunity.T2_Management_Approval__c</members>
+        <members>Opportunity.T2_Override_Comments__c</members>
+        <members>Opportunity.T2_Override__c</members>
+        <members>Opportunity.T2_Project_Approval__c</members>
+        <members>Opportunity.T2_Project_Comments__c</members>
+        <members>Opportunity.T2_Split_Amount__c</members>
+        <members>Opportunity.T2_Split_Check__c</members>
+        <members>Opportunity.T3_From_Products__c</members>
+        <members>Opportunity.T3_Override_Comments__c</members>
+        <members>Opportunity.T3_Override__c</members>
+        <members>Opportunity.T3_Split_Amount__c</members>
+        <members>Opportunity.T3_Split_Check__c</members>
+        <members>Opportunity.Technical_Contact_Name__c</members>
+        <members>Opportunity.Technical_Contact_email__c</members>
+        <members>Opportunity.Test_Forecast__c</members>
+        <members>Opportunity.Test_Record__c</members>
+        <members>Opportunity.Total_Amount_ClearHub__c</members>
+        <members>Opportunity.Total_Amount_Consulting_Final_c__c</members>
+        <members>Opportunity.Total_Amount_Consulting__c</members>
+        <members>Opportunity.Total_Amount_Final__c</members>
+        <members>Opportunity.Total_Amount_GitLab_Licenses__c</members>
+        <members>Opportunity.Total_Amount_In_Company_Currency__c</members>
+        <members>Opportunity.Total_Amount_Licences_Final__c</members>
+        <members>Opportunity.Total_Amount_Licences__c</members>
+        <members>Opportunity.Total_Amount_Licenses_New__c</members>
+        <members>Opportunity.Total_Amount_Licenses_Ren_Upgrade__c</members>
+        <members>Opportunity.Total_Amount_Licenses_Renewals__c</members>
+        <members>Opportunity.Total_Amount_Licenses_Upgrades__c</members>
+        <members>Opportunity.Total_Amount_MS_Final__c</members>
+        <members>Opportunity.Total_Amount_MS__c</members>
+        <members>Opportunity.Total_Amount_Service__c</members>
+        <members>Opportunity.Total_Amount_Services_Final__c</members>
+        <members>Opportunity.Total_Amount_T2__c</members>
+        <members>Opportunity.Total_Amount_T3__c</members>
+        <members>Opportunity.Total_Amount__c</members>
+        <members>Opportunity.Total_Buy_Price_Licenses__c</members>
+        <members>Opportunity.Total_Buy_Price_Services__c</members>
+        <members>Opportunity.Total_Buy_Price__c</members>
+        <members>Opportunity.Total_Buy_Price_correct_exchange_rate__c</members>
+        <members>Opportunity.Total_Buy_Price_in_USD_NEW__c</members>
+        <members>Opportunity.Total_Margin_Declarative__c</members>
+        <members>Opportunity.Total_Margin_Final__c</members>
+        <members>Opportunity.Total_Margin_Licences_Final__c</members>
+        <members>Opportunity.Total_Margin_Licenses__c</members>
+        <members>Opportunity.Total_Margin_Services__c</members>
+        <members>Opportunity.Total_Number_of_Tasks__c</members>
+        <members>Opportunity.Total_Quote_amounts__c</members>
+        <members>Opportunity.Trigger_Sync__c</members>
+        <members>Opportunity.US_Managed_by_UK__c</members>
+        <members>Opportunity.Upgrades_products__c</members>
+        <members>Opportunity.Use_Account_Currency__c</members>
+        <members>Opportunity.Use_Custom_Billing_Adress__c</members>
+        <members>Opportunity.X2nd_Opp_Owner_Margin__c</members>
+        <members>Opportunity.awsapn__APN_CRM_Id__c</members>
+        <members>Opportunity.awsapn__Eligible_to_Sync_with_APN__c</members>
+        <members>Opportunity.awsapn__Last_APN_Sync_Date__c</members>
+        <members>Opportunity.awsapn__Sync_with_Partner_Central__c</members>
+        <members>Opportunity.celigo_sfnsio__Bill_To_Tier__c</members>
+        <members>Opportunity.celigo_sfnsio__Contract_Opportunity__c</members>
+        <members>Opportunity.celigo_sfnsio__Contract_Term__c</members>
+        <members>Opportunity.celigo_sfnsio__Distributor__c</members>
+        <members>Opportunity.celigo_sfnsio__End_Date__c</members>
+        <members>Opportunity.celigo_sfnsio__End_User__c</members>
+        <members>Opportunity.celigo_sfnsio__From_Contract__c</members>
+        <members>Opportunity.celigo_sfnsio__NS_Originated_Order__c</members>
+        <members>Opportunity.celigo_sfnsio__NetSuite_Id__c</members>
+        <members>Opportunity.celigo_sfnsio__NetSuite_Opportunity_Id__c</members>
+        <members>Opportunity.celigo_sfnsio__NetSuite_Opportunity_Record_Url__c</members>
+        <members>Opportunity.celigo_sfnsio__NetSuite_Order_Number__c</members>
+        <members>Opportunity.celigo_sfnsio__NetSuite_Record__c</members>
+        <members>Opportunity.celigo_sfnsio__NetSuite_Sync_Error__c</members>
+        <members>Opportunity.celigo_sfnsio__Renewal_Term__c</members>
+        <members>Opportunity.celigo_sfnsio__Reseller__c</members>
+        <members>Opportunity.celigo_sfnsio__Ship_To_Tier__c</members>
+        <members>Opportunity.celigo_sfnsio__Skip_Export_To_NetSuite__c</members>
+        <members>Opportunity.celigo_sfnsio__Start_Date__c</members>
+        <members>Opportunity.celigo_sfnsio__Test_Mode_Record__c</members>
+        <members>Opportunity.deal_reg_value_posted_to_netsuite__c</members>
+        <members>Opportunity.lic_refund_amount__c</members>
+        <members>Opportunity.multi_year_license_opp__c</members>
+        <members>Opportunity.total_support_products__c</members>
         <name>CustomField</name>
     </types>
     <types>
@@ -92,22 +517,6 @@
         <members>MakeWebhookOpportunityStageConfig.Justify</members>
         <members>MakeWebhookOpportunityStageConfig.Order</members>
         <members>MakeWebhookOpportunityStageConfig.Test_ClosedWonAwaitingApproval</members>
-        <members>OpportunityLineItemColumnConfig.AdditionalInfo</members>
-        <members>OpportunityLineItemColumnConfig.Discount</members>
-        <members>OpportunityLineItemColumnConfig.EditableCostPriceUSD</members>
-        <members>OpportunityLineItemColumnConfig.EditableUnitListPriceUSD</members>
-        <members>OpportunityLineItemColumnConfig.EndDate</members>
-        <members>OpportunityLineItemColumnConfig.LossReviewed</members>
-        <members>OpportunityLineItemColumnConfig.Product</members>
-        <members>OpportunityLineItemColumnConfig.Quantity</members>
-        <members>OpportunityLineItemColumnConfig.SEN</members>
-        <members>OpportunityLineItemColumnConfig.StartDate</members>
-        <members>OpportunityLineItemColumnConfig.TotalSalesPrice</members>
-        <members>OpportunityLineItemColumnConfig.Type</members>
-        <members>OpportunityLineItemColumnConfig.UnitOfMeasure</members>
-        <members>OpportunityLineItemColumnConfig.UnitPrice</members>
-        <members>OpportunityLineItemColumnConfig.UnusualDiscountReviewed</members>
-        <members>OpportunityLineItemColumnConfig.UserCount</members>
         <members>Opportunity_Readiness_Rule.Consulting_Awaiting_NonUKUS</members>
         <members>Opportunity_Readiness_Rule.Consulting_Awaiting_UKUS</members>
         <members>Opportunity_Readiness_Rule.Consulting_Order_NonUKUS</members>
@@ -334,10 +743,12 @@
     </types>
     <types>
         <members>Account</members>
+        <members>Account_Pool_Setting__c</members>
         <members>ApiResponseCache__c</members>
         <members>AtlassianOffering__c</members>
         <members>AtlassianProduct__c</members>
         <members>AtlassianRegSubmission__c</members>
+        <members>AutomationSettings__c</members>
         <members>Buying_Exchange_Rate__c</members>
         <members>CurrencyRateMarkup__mdt</members>
         <members>DefaultOpportunityOwner__c</members>
@@ -346,23 +757,48 @@
         <members>KAMplan__c</members>
         <members>KAMtemplateItem__c</members>
         <members>KAMtemplate__c</members>
+        <members>Key_Contact_Role__c</members>
         <members>Lead</members>
+        <members>LogEntryDataMaskRule__mdt</members>
+        <members>LogEntryEvent__e</members>
+        <members>LogEntryTagRule__mdt</members>
+        <members>LogEntryTag__c</members>
+        <members>LogEntry__c</members>
+        <members>LogStatus__mdt</members>
+        <members>Log__c</members>
+        <members>LoggerParameter__mdt</members>
+        <members>LoggerPlugin__mdt</members>
+        <members>LoggerSObjectHandler__mdt</members>
+        <members>LoggerScenarioRule__mdt</members>
+        <members>LoggerScenario__c</members>
+        <members>LoggerSettings__c</members>
+        <members>LoggerTag__c</members>
         <members>MakeWebhookOpportunityStageConfig__mdt</members>
         <members>MakeWebhookSettings__c</members>
+        <members>Microsoft_Solution_Detail__c</members>
+        <members>Microsoft_Solutions__c</members>
         <members>OpportunityLineItem</members>
-        <members>OpportunityLineItemColumnConfig__mdt</members>
         <members>PPC_HealthCheckSettings__c</members>
         <members>PPC_InvoiceAutoImportSettings__c</members>
         <members>PPC_TransactionAccount__mdt</members>
+        <members>Partner_Role__c</members>
         <members>PendingInvoice__c</members>
         <members>PortalProductToSalesforceMapping__mdt</members>
         <members>PpcCredentialStatus__c</members>
         <members>PpcProductToSalesforceMapping__mdt</members>
+        <members>PricebookID__c</members>
         <members>PromotionCode__c</members>
+        <members>Subsidiary_Approver__mdt</members>
+        <members>Test_Setting__c</members>
+        <members>Tier__c</members>
         <name>CustomObject</name>
     </types>
     <types>
+        <members>Account_Owner_Manager</members>
+        <members>Account_Owner_Self_Service</members>
+        <members>Account_Owner_at_Close_Override</members>
         <members>Allow_Product2_Create</members>
+        <members>Bypass_Opportunity_Readiness</members>
         <members>CanExecuteLogBatchPurger</members>
         <members>CanModifyLoggerSettings</members>
         <members>Eficode_Office_CH</members>
@@ -453,7 +889,6 @@
         <members>Cost_Price_Opp_product_Selection</members>
         <members>Cost_Price_Opp_product_Selection_Edit</members>
         <members>Create_All_Splits_T1_T2_T3</members>
-        <members>Create_Opportunity_Record</members>
         <members>Create_Order_from_Opportunity_1</members>
         <members>Create_Tasks_for_KAM_Plan_2</members>
         <members>Create_information_request_task</members>
@@ -469,9 +904,6 @@
         <members>Default_Product_fields_Creation</members>
         <members>Default_Product_specialist</members>
         <members>Default_field_values_at_opportunity_creation</members>
-        <members>DeleteOppProduct</members>
-        <members>Delete_Opp_Splits_when_Opp_Team_Is_Deleted</members>
-        <members>Delete_Opportunity_Product</members>
         <members>Delete_Split_0</members>
         <members>Delete_Splits_At_Modification_of_the_opportunity</members>
         <members>Delete_Splits_when_account_owner_is_changed</members>
@@ -490,10 +922,7 @@
         <members>Flow_Fill_the_first_lead_Status_Edit_Date</members>
         <members>Flow_Start_Date_unique</members>
         <members>For_Licences_revenue_type_the_LIC_Editable_Cost_Price_in_USD_field_must_be_fille</members>
-        <members>Get_Daily_Exchange_Rate_Subflow</members>
-        <members>Get_Line_Items_Subflow</members>
         <members>IT_Notifications</members>
-        <members>Identifying_default_values_for_MEDDPICC</members>
         <members>Invoicing_Partner_End_User_Logic_Reverse</members>
         <members>Invoicing_Partner_End_User_Logic_when_opportunity_is_closed_won</members>
         <members>Is_first_opportunity_won</members>
@@ -504,7 +933,6 @@
         <members>Launch_Roll_Up_after_1_min_of_the_opp_being_created</members>
         <members>Launch_Roll_Ups</members>
         <members>Lead_Creation</members>
-        <members>Lead_Creation_1</members>
         <members>Lead_Creation_migrated</members>
         <members>Lead_Creation_or_Modification</members>
         <members>Lead_Marked_as_Closed_Won</members>
@@ -533,7 +961,6 @@
         <members>Opportunity_Create_Services_in_Portfolio_Opp_Prods</members>
         <members>Opportunity_Creation_Screen</members>
         <members>Opportunity_Currency</members>
-        <members>Opportunity_Custom_Billing_Address</members>
         <members>Opportunity_Finance_review_status_change</members>
         <members>Opportunity_Lead_Source_to_Account_if_1st_Opp_Won</members>
         <members>Opportunity_Product_Update_Revenue_type_picklist</members>
@@ -544,9 +971,7 @@
         <members>Opportunity_Update_Closed_won_information_to_Account</members>
         <members>Opportunity_Update_Closed_won_information_to_KAM_Plan_Test</members>
         <members>Opportunity_Update_Opp_fields_for_UK_and_US</members>
-        <members>POP_Up_Custom_Validation</members>
         <members>PPC_Health_Slack_Update</members>
-        <members>PVR_Rebate_Currency_Convert_Flow</members>
         <members>Payment_Terms_Modification_From_Account</members>
         <members>PrimaryContact</members>
         <members>Primary_Campaign_Source_Automation</members>
@@ -567,7 +992,6 @@
         <members>Quote_Synced_date_Today</members>
         <members>Quote_Update_First_Last_Offer_Sent_Field</members>
         <members>Quote_introduction_from_Oppo_to_Quote</members>
-        <members>Quote_updates_Creation</members>
         <members>Roll_Up_Team_Members_Name_to_Opp</members>
         <members>Roll_Up_Team_Members_Name_to_Opp_Roll_Up_Team_Members_Name_to_Opp_when_Opp_is_cr</members>
         <members>Roll_Up_Team_Members_Name_to_Opp_when_Member_is_deleted</members>
@@ -577,13 +1001,11 @@
         <members>ScreenFlow_Add_to_T1_T2_T3_Splits</members>
         <members>Send_Automatic_Purchasing_Email_Notification_when_Full_Licence_is_Sent</members>
         <members>Send_Batch_Email</members>
-        <members>Send_Email_to_Account_Owner</members>
         <members>Send_Notification_to_Slack_for_AI_offering_Product</members>
         <members>Send_Proposal_Request</members>
         <members>Send_Quote_Reminders</members>
         <members>Send_Slack_Message_to_Sales_Support_Slack_Channel</members>
         <members>Send_Slack_Message_to_Scandinavia_Slack_Channel</members>
-        <members>Send_Slack_Notification_about_Sales_Support_Required</members>
         <members>Send_Slack_Notification_to_ScandicDeals_Channel</members>
         <members>Send_new_lead_notification</members>
         <members>Sending_a_Slack_message_for_the_MS_product_family_for_Closed_Won_opportunity_rec</members>
@@ -595,15 +1017,10 @@
         <members>Set_Status_Last_Modified_Date</members>
         <members>Set_default_owner_on_imported_renewal_oppty</members>
         <members>Set_last_invoice_date</members>
-        <members>Set_the_Auto_Renewal_checkbox_to_true</members>
-        <members>Show_all_ordered_products_to_account_level</members>
         <members>Slack_Send_MS_Support_ticket_notifications</members>
         <members>Slack_Send_won_case_notifications</members>
         <members>Slack_Won_Opportunity_notification</members>
         <members>Stage_Updates</members>
-        <members>Stall_Opportunity_Records</members>
-        <members>Stalled_Opportunities</members>
-        <members>Standard_to_ACE_Opportunity_Sync</members>
         <members>T1_Opp_No_when_account_is_changed</members>
         <members>T1_Opp_Yes_from_Account</members>
         <members>T1_Opp_Yes_from_Opportunity</members>
@@ -654,11 +1071,7 @@
         <members>Update_Lead_Status_after_Event_Creation</members>
         <members>Update_Lead_Status_after_Task_Creation</members>
         <members>Update_Opp_Record_Manager_s_judgement</members>
-        <members>Update_Opportunity_AI_field</members>
-        <members>Update_Opportunity_Billing_Address_when_Account_s_Billing_address_information_is</members>
-        <members>Update_Opportunity_Billing_address_when_custom_billing_address_field_is_marked</members>
         <members>Update_Opportunity_Product_Start_and_End_Date_Information_based_on_Opportunity_c</members>
-        <members>Update_Opportunity_Segment</members>
         <members>Update_Pillar</members>
         <members>Update_Product</members>
         <members>Update_Product_Create_and_Edit</members>
@@ -673,8 +1086,6 @@
         <members>Update_Task_Creation_1</members>
         <members>Update_Units_fields_when_license_product_has_been_added</members>
         <members>Update_the_Opportunity_Lead_Source</members>
-        <members>Updated_the_Opportunity_s_Billing_Address_Information</members>
-        <members>Weekly_Pipeline_Notification</members>
         <members>X1st_Opportunity_Closed_Won</members>
         <members>X1st_response_to_case</members>
         <members>X8_Margin_for_Estimate_Licensing_Revenue</members>
@@ -754,9 +1165,6 @@
         <members>Default_Product_fields_Creation</members>
         <members>Default_Product_specialist</members>
         <members>Default_field_values_at_opportunity_creation</members>
-        <members>DeleteOppProduct</members>
-        <members>Delete_Opp_Splits_when_Opp_Team_Is_Deleted</members>
-        <members>Delete_Opportunity_Product</members>
         <members>Delete_Split_0</members>
         <members>Delete_Splits_At_Modification_of_the_opportunity</members>
         <members>Delete_Splits_when_account_owner_is_changed</members>
@@ -775,8 +1183,6 @@
         <members>Flow_Fill_the_first_lead_Status_Edit_Date</members>
         <members>Flow_Start_Date_unique</members>
         <members>For_Licences_revenue_type_the_LIC_Editable_Cost_Price_in_USD_field_must_be_fille</members>
-        <members>Get_Daily_Exchange_Rate_Subflow</members>
-        <members>Get_Line_Items_Subflow</members>
         <members>IT_Notifications</members>
         <members>Identifying_default_values_for_MEDDPICC</members>
         <members>Invoicing_Partner_End_User_Logic_Reverse</members>
@@ -789,7 +1195,6 @@
         <members>Launch_Roll_Up_after_1_min_of_the_opp_being_created</members>
         <members>Launch_Roll_Ups</members>
         <members>Lead_Creation</members>
-        <members>Lead_Creation_1</members>
         <members>Lead_Creation_migrated</members>
         <members>Lead_Creation_or_Modification</members>
         <members>Lead_Marked_as_Closed_Won</members>
@@ -818,7 +1223,6 @@
         <members>Opportunity_Create_Services_in_Portfolio_Opp_Prods</members>
         <members>Opportunity_Creation_Screen</members>
         <members>Opportunity_Currency</members>
-        <members>Opportunity_Custom_Billing_Address</members>
         <members>Opportunity_Finance_review_status_change</members>
         <members>Opportunity_Lead_Source_to_Account_if_1st_Opp_Won</members>
         <members>Opportunity_Product_Update_Revenue_type_picklist</members>
@@ -829,9 +1233,7 @@
         <members>Opportunity_Update_Closed_won_information_to_Account</members>
         <members>Opportunity_Update_Closed_won_information_to_KAM_Plan_Test</members>
         <members>Opportunity_Update_Opp_fields_for_UK_and_US</members>
-        <members>POP_Up_Custom_Validation</members>
         <members>PPC_Health_Slack_Update</members>
-        <members>PVR_Rebate_Currency_Convert_Flow</members>
         <members>Payment_Terms_Modification_From_Account</members>
         <members>PrimaryContact</members>
         <members>Primary_Campaign_Source_Automation</members>
@@ -852,7 +1254,6 @@
         <members>Quote_Synced_date_Today</members>
         <members>Quote_Update_First_Last_Offer_Sent_Field</members>
         <members>Quote_introduction_from_Oppo_to_Quote</members>
-        <members>Quote_updates_Creation</members>
         <members>Roll_Up_Team_Members_Name_to_Opp</members>
         <members>Roll_Up_Team_Members_Name_to_Opp_Roll_Up_Team_Members_Name_to_Opp_when_Opp_is_cr</members>
         <members>Roll_Up_Team_Members_Name_to_Opp_when_Member_is_deleted</members>
@@ -862,13 +1263,11 @@
         <members>ScreenFlow_Add_to_T1_T2_T3_Splits</members>
         <members>Send_Automatic_Purchasing_Email_Notification_when_Full_Licence_is_Sent</members>
         <members>Send_Batch_Email</members>
-        <members>Send_Email_to_Account_Owner</members>
         <members>Send_Notification_to_Slack_for_AI_offering_Product</members>
         <members>Send_Proposal_Request</members>
         <members>Send_Quote_Reminders</members>
         <members>Send_Slack_Message_to_Sales_Support_Slack_Channel</members>
         <members>Send_Slack_Message_to_Scandinavia_Slack_Channel</members>
-        <members>Send_Slack_Notification_about_Sales_Support_Required</members>
         <members>Send_Slack_Notification_to_ScandicDeals_Channel</members>
         <members>Send_new_lead_notification</members>
         <members>Sending_a_Slack_message_for_the_MS_product_family_for_Closed_Won_opportunity_rec</members>
@@ -880,15 +1279,10 @@
         <members>Set_Status_Last_Modified_Date</members>
         <members>Set_default_owner_on_imported_renewal_oppty</members>
         <members>Set_last_invoice_date</members>
-        <members>Set_the_Auto_Renewal_checkbox_to_true</members>
-        <members>Show_all_ordered_products_to_account_level</members>
         <members>Slack_Send_MS_Support_ticket_notifications</members>
         <members>Slack_Send_won_case_notifications</members>
         <members>Slack_Won_Opportunity_notification</members>
         <members>Stage_Updates</members>
-        <members>Stall_Opportunity_Records</members>
-        <members>Stalled_Opportunities</members>
-        <members>Standard_to_ACE_Opportunity_Sync</members>
         <members>T1_Opp_No_when_account_is_changed</members>
         <members>T1_Opp_Yes_from_Account</members>
         <members>T1_Opp_Yes_from_Opportunity</members>
@@ -939,11 +1333,7 @@
         <members>Update_Lead_Status_after_Event_Creation</members>
         <members>Update_Lead_Status_after_Task_Creation</members>
         <members>Update_Opp_Record_Manager_s_judgement</members>
-        <members>Update_Opportunity_AI_field</members>
-        <members>Update_Opportunity_Billing_Address_when_Account_s_Billing_address_information_is</members>
-        <members>Update_Opportunity_Billing_address_when_custom_billing_address_field_is_marked</members>
         <members>Update_Opportunity_Product_Start_and_End_Date_Information_based_on_Opportunity_c</members>
-        <members>Update_Opportunity_Segment</members>
         <members>Update_Pillar</members>
         <members>Update_Product</members>
         <members>Update_Product_Create_and_Edit</members>
@@ -958,8 +1348,6 @@
         <members>Update_Task_Creation_1</members>
         <members>Update_Units_fields_when_license_product_has_been_added</members>
         <members>Update_the_Opportunity_Lead_Source</members>
-        <members>Updated_the_Opportunity_s_Billing_Address_Information</members>
-        <members>Weekly_Pipeline_Notification</members>
         <members>X1st_Opportunity_Closed_Won</members>
         <members>X1st_response_to_case</members>
         <members>X8_Margin_for_Estimate_Licensing_Revenue</members>
@@ -1012,7 +1400,6 @@
         <name>LightningComponentBundle</name>
     </types>
     <types>
-        <members>AtlassianCommerceApi</members>
         <members>Atlassian_deal_Reg_API</members>
         <members>Eficode_Office_CH</members>
         <members>Eficode_Office_DE</members>
@@ -1031,14 +1418,94 @@
     </types>
     <types>
         <members>API_Only_user</members>
+        <members>AccessDevOpsCenterNamedCredentials</members>
+        <members>Account_Owner_at_Close_Override</members>
+        <members>Account_Ownership_Manager</members>
+        <members>Account_Ownership_Self_Service</members>
+        <members>Add_to_Opportunity_Split</members>
+        <members>Adjusting_List_View_Permisson</members>
+        <members>Agentforce_Service_Agent891632283_Permissions</members>
+        <members>Agileday_Opportunity_Opportunity_Product_and_Contact_Fields_Permisson</members>
         <members>Atlassian_Deal_Reg_Access</members>
         <members>Atlassian_PPC_Access</members>
         <members>Atlassian_PPC_All_Offices</members>
         <members>Atlassian_PPC_Finnish_Office</members>
         <members>Atlassian_PPC_Import_Access</members>
         <members>Atlassian_PPC_United_Kingdom_Office</members>
+        <members>Automated_Case_User</members>
+        <members>Badge_Object_Access</members>
+        <members>Campaign_Influence</members>
+        <members>Create_new_product</members>
+        <members>Dashboard_Permission</members>
         <members>Documentation_Access</members>
+        <members>Edit_Quote_Template</members>
+        <members>Flow_Run_and_Manage_Flow</members>
+        <members>Forecast_View_Permission</members>
+        <members>Funnel_Report_Pack_Access</members>
+        <members>Gemini_Integration_Access</members>
+        <members>HighVelocitySalesUser</members>
+        <members>HubSpot_Account_Hierarchy_Integration</members>
+        <members>HubSpot_Integration_Permissions_Extra_Admin_Permission</members>
+        <members>JSM</members>
         <members>JSON_Converter</members>
+        <members>Jira_Connector_Readable</members>
+        <members>KAM_User</members>
+        <members>LinkedIn_Sales_Navigator_Standard_User_Cloned</members>
+        <members>LoggerAdmin</members>
+        <members>LoggerEndUser</members>
+        <members>LoggerLogCreator</members>
+        <members>LoggerLogViewer</members>
+        <members>MCP_Client_User</members>
+        <members>Manage_Accounts</members>
+        <members>Manage_Contacts</members>
+        <members>Manage_Leads</members>
+        <members>Manage_MS_Sales_Support_Cases</members>
+        <members>Manage_Opportunities</members>
+        <members>Manage_Opportunities_Modify_ALL</members>
+        <members>Manage_Products</members>
+        <members>Manage_Public_List</members>
+        <members>Opportunity_Approval_Slack</members>
+        <members>Opportunity_Readiness</members>
+        <members>Opportunity_Readiness_Bypass</members>
+        <members>PS_Support_Team_ReadAccess</members>
+        <members>PS_Support_Zapier_Integration</members>
+        <members>Password_never_expires</members>
+        <members>Peeklogic_Access</members>
+        <members>Project_Object_Permission</members>
+        <members>Quote_Offer_PDF</members>
+        <members>Receive_Certificate_Expiration_Notifications</members>
+        <members>SOAP_API_Login_Access</members>
+        <members>Sales_User</members>
+        <members>Salesforce_API_integration</members>
+        <members>Salesforce_Integration_user_permission</members>
+        <members>See_All_Forecasts</members>
+        <members>Send_to_Netsuit_Permission</members>
+        <members>SentOS_Agent_Access</members>
+        <members>Set_Audit_Fields_upon_Record_Creation</members>
+        <members>SettingsViewer</members>
+        <members>Sheets_Reporting_Integration</members>
+        <members>Single_Sign_On_SSO</members>
+        <members>Update_Converted_Leads</members>
+        <members>Use_Any_API_Auth</members>
+        <members>View_All_Profile_Permission</members>
+        <members>View_Exchange_Rate_Permission</members>
+        <members>View_Netsuite_Projects</members>
+        <members>View_and_Edit_Converted_Leads_permission</members>
+        <members>Waive_MFA</members>
+        <members>Zefort_Integration_Admin</members>
+        <members>Zefort_Integration_User</members>
+        <members>sf_devops_InitializeEnvironments</members>
+        <members>sf_devops_NamedCredentials</members>
+        <members>sfdcInternalInt__sfdc_a360</members>
+        <members>sfdcInternalInt__sfdc_a360_sfcrm_data_extract</members>
+        <members>sfdcInternalInt__sfdc_activityplatform</members>
+        <members>sfdcInternalInt__sfdc_chatbot</members>
+        <members>sfdcInternalInt__sfdc_nc_constraints_engine_deploy</members>
+        <members>sfdcInternalInt__sfdc_platformmetabolism_slagent</members>
+        <members>sfdcInternalInt__sfdc_scrt2</members>
+        <members>sfdcInternalInt__sfdc_slack</members>
+        <members>sfdcInternalInt__sfdc_tua_dqa_service</members>
+        <members>sfdc_aiplanner_service_permset</members>
         <name>PermissionSet</name>
     </types>
     <types>

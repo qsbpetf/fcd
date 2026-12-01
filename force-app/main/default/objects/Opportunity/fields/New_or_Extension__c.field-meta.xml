@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>New_or_Extension__c</fullName>
+    <inlineHelpText>MANDATORY: Let us know whether this is a new engagement or an extension to an existing one. Where the opp is for an extension of a project already in Agileday and Netsuite, you must add the &apos;P&apos; project number into the &apos;Related Project&apos; field.</inlineHelpText>
+    <label>New or Extension?</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>true</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>New (New Project required in NS)</fullName>
+                <default>false</default>
+                <label>New (New Project required in NS)</label>
+            </value>
+            <value>
+                <fullName>Extension (Use Existing Project in NS)</fullName>
+                <default>false</default>
+                <label>Extension (Use Existing Project in NS)</label>
+            </value>
+            <value>
+                <fullName>Extension (New Project required in NS)</fullName>
+                <default>false</default>
+                <label>Extension (New Project required in NS)</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

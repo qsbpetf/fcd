@@ -13,8 +13,6 @@
     <columns>LEAD.CREATED_DATE</columns>
     <columns>CORE.USERS.ALIAS</columns>
     <columns>Disqualification_Reason__c</columns>
-    <columns>Country_2__c</columns>
-    <columns>CV_Country__c</columns>
     <filterScope>Everything</filterScope>
     <filters>
         <field>CV_Subsidiary__c</field>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customPermissions>
+        <enabled>true</enabled>
+        <name>Bypass_Opportunity_Readiness</name>
+    </customPermissions>
+    <description>Assign to integration users (for example the NetSuite sync user) so their updates are not blocked by the Opportunity readiness check. Do not assign to people.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Opportunity Readiness Bypass</label>
+</PermissionSet>

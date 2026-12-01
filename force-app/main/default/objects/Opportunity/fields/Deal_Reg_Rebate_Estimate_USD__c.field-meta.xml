@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Deal_Reg_Rebate_Estimate_USD__c</fullName>
+    <externalId>false</externalId>
+    <formula>if( isblank(  Deal_Reg_Rebate_Value__c) , 
+
+if( or(  Sum_of_Qualifying_Cloud__c &gt; 49999 ,  Sum_of_Qualifying_DC__c &gt; 49999 ) , ((  Cloud_Core_New_Buy_Price__c * 0.10 ) + (  Cloud_Core_Upgrade_Buy_Price__c * 0.030 ) + (  Sum_of_Core_DC_Buy_Price__c * 0.05 ) + (  DC_Core_Upgrade_Buy_Price__c * 0.015 )) , 0)
+
+, Deal_Reg_Rebate_Value__c)</formula>
+    <label>Deal Reg Rebate Estimate ($USD)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

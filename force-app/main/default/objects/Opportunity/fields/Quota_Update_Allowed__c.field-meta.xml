@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Quota_Update_Allowed__c</fullName>
+    <formula>ISPICKVAL(StageName, &quot;Explore&quot;)  || 
+ISPICKVAL(StageName, &quot;Identify Needs&quot;)  || 
+ISPICKVAL(StageName, &quot;Develop Solution&quot;)  || 
+ISPICKVAL(StageName, &quot;Evaluate&quot;)  || 
+ISPICKVAL(StageName, &quot;Justify&quot;)  || 
+ISPICKVAL(StageName, &quot;Closing&quot;) 
+
+ || 
+
+(
+(
+ISPICKVAL(StageName, &quot;Closed won - awaiting approval&quot;) ||
+ISPICKVAL(StageName, &quot;Order&quot;)
+)
+&amp;&amp;
+CEILING(MONTH(CloseDate)/3) = CEILING(MONTH(TODAY())/3)
+&amp;&amp;
+YEAR(CloseDate) = YEAR(TODAY())
+
+)
+
+ || 
+
+(
+(
+ISPICKVAL(StageName, &quot;Closed Lost&quot;)  || 
+ISPICKVAL(StageName, &quot;Duplicate - Error in Opp&quot;)  || 
+ISPICKVAL(StageName, &quot;Duplicate - Multiple Options&quot;)  || 
+ISPICKVAL(StageName, &quot;Duplicate - Dead Quote&quot;)  || 
+ISPICKVAL(StageName, &quot;Cancelled After Invoice&quot;)
+)
+&amp;&amp;
+CloseDate &gt; TODAY()-90
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Quotas Update Allowed</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

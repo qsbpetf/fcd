@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Anglo_1st_Quote_or_Qwilr_Date__c</fullName>
+    <formula>if (  Date_Offer_Sent__c &gt;  Qwilr_Proposal_Date__c , Date_Offer_Sent__c ,  Qwilr_Proposal_Date__c )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Anglo: 1st Quote or Qwilr Date</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

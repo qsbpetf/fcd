@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Deal_Reg_Rebate_Value_Currency__c</fullName>
+    <formula>IF ( ISPICKVAL(CurrencyIsoCode , &quot;USD&quot;), Deal_Reg_Rebate_Value__c,
+Deal_Reg_Rebate_Value__c * Exchange_Rate_from_Products__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Deal Reg Rebate Value</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

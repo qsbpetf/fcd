@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Opp_subject_to_reminder__c</fullName>
+    <formula>IF(Nb_quotes_subject_to_reminder__c &gt; 0, TRUE, FALSE)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Opp subject to reminder</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

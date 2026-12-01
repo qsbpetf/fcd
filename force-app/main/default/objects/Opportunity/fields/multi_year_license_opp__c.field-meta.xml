@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>multi_year_license_opp__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Check this box to indicate this is part of a multi-year license deal. This will filter it out of several reports, such as opps to purchase now, or to move to Netsuite now.</description>
+    <inlineHelpText>Check this box to indicate this is part of a multi-year license deal. This will filter it out of several reports, such as opps to purchase now, or to move to Netsuite now.</inlineHelpText>
+    <label>Multi-Year License Opp</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

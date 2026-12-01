@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Netsuite_Record_Type__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+  AND(NS_Sales_Order_Required__c, NS_Project_Required__c),
+  &quot;Sales Order + Project&quot;,
+  IF(
+    NS_Project_Required__c,
+    &quot;Project&quot;,
+    &quot;Sales Order&quot;
+  )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Netsuite Record Type</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

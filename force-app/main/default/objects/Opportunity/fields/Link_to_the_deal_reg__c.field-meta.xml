@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Link_to_the_deal_reg__c</fullName>
+    <description>portal.github.partners - Desription field</description>
+    <inlineHelpText>portal.github.partners - help text field</inlineHelpText>
+    <label>Link to the deal reg</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Url</type>
+</CustomField>

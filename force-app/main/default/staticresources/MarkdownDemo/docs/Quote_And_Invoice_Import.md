@@ -130,43 +130,34 @@ Setup label: **PPC Product To Salesforce Mapping**. Read by manual quote import,
 
 | Field | How it is used |
 | --- | --- |
-| `ProductName__c` | Match key. Blank on the Cloud default row. `__DEFAULT_DATACENTER__` on the Data Center default row. |
+| `ProductName__c` | Match key. Blank on the default row. |
 | `SalesforceProductName__c` | `Product2.Name` to use. |
 
-The mapper tries two keys, in order, and stops at the first key that has a metadata row:
-
-1. The description, trimmed.
-2. The same text with one trailing currency parenthesis removed, for example `(USD, Default, 17-02-2026)` or `(USD, Default)`. A parenthesis inside the product name is left in place.
+The search key is the line **description** with everything from the first `(` removed, then trimmed.
 
 `Jira, Premium, Annual (USD, Default, 29-03-2024)` matches a row whose `ProductName__c` is `Jira, Premium, Annual`.
 
-`Jira (Data Center) Annual (USD, Default, 17-02-2026)` matches a row whose `ProductName__c` is `Jira (Data Center) Annual`. The older cut, everything before the first `(`, is not used. That cut turned this line into `Jira`.
-
-`PpcPortalProductMapper.mapProduct` then does this. An unknown description stays `found = true` and uses a default product. `found = false` means duplicate rows for that name, or a Salesforce product name stored as the text `null`.
+`PpcPortalProductMapper.mapProduct` then does this. An unknown description stays `found = true` and uses the default product. `found = false` means duplicate rows for that name, or a Salesforce product name stored as the text `null`.
 
 ```mermaid
 flowchart TD
-    desc["Trimmed description"] --> full{"Exactly one row<br/>for the full text?"}
-    full -->|Yes| useFull["Use that product"]
-    full -->|Several| fail["found is false"]
-    full -->|None| strip["Remove one trailing<br/>currency parenthesis"]
-    strip --> short{"Exactly one row<br/>for the remainder?"}
-    short -->|Yes| useShort["Use that product"]
-    short -->|Several| fail
-    short -->|None| signal{"Data Center description<br/>and a Data Center default?"}
-    signal -->|Yes| dc["Use the Data Center marketplace default"]
-    signal -->|No| cloud["Use the Cloud marketplace default"]
+    key["Description before the first parenthesis"] --> n{"How many<br/>metadata<br/>rows?"}
+    n -->|One| named{"Name is empty<br/>or the text null?"}
+    named -->|Yes| fail["found is false"]
+    named -->|No| use["found is true. The next step fails if no Product2 has that name"]
+    n -->|None| def["found is true. Use the marketplace default"]
+    n -->|More than one| fail
 ```
 
-1. Exactly one row for the first key that matches: look up `Product2` by `SalesforceProductName__c`. `found` is set to true when the metadata name is non-empty, including when no `Product2` has that name. The next step then fails because the product id is missing. Keep `SalesforceProductName__c` identical to `Product2.Name`.
-2. No row for either key: `found` is still true. A description that contains `(Data Center)`, or that ends with `DATACENTER`, uses `Default_002`. Its product name is the reserved text `__DEFAULT_DATACENTER__`, and its Salesforce product is **Atlassian Data Center - Marketplace Application**. Every other unknown description uses `Default_001`, **Atlassian Cloud - Marketplace Application**. If `Default_002` is missing, the Cloud default is used. The log text says the product name is unknown, and the line is still mapped.
-3. More than one row with the same `ProductName__c`: `found` is false. Neither default is used.
+1. Exactly one row with that product name: look up `Product2` by `SalesforceProductName__c`. `found` is set to true when the metadata name is non-empty, including when no `Product2` has that name. The next step then fails because the product id is missing. Keep `SalesforceProductName__c` identical to `Product2.Name`.
+2. No row with that product name: `found` is still true. The line uses the default row, the one with a blank `ProductName__c`. In this repo that is `Default_001`, Salesforce product **Atlassian Cloud - Marketplace Application**. The log text says the product name is unknown, and the line is still mapped.
+3. More than one row with the same `ProductName__c`: `found` is false. The default product is not used.
 
-So an unmapped Commerce API description does not show up as `found=false`. It becomes one of the two marketplace-application products. `found=false` means duplicate metadata rows for that name, or a metadata row whose Salesforce product name was stored as the text `null`.
+So an unmapped Commerce API description does not show up as `found=false`. It becomes the marketplace-application product. `found=false` means duplicate metadata rows for that name, or a metadata row whose Salesforce product name was stored as the text `null`.
 
 Quote lines pass `upcomingBills.lines[].description`. Invoice lines pass `items[].description`. The monthly job calls `PpcOpportunityProductMapper.mapProducts` on the invoice with merging turned on, which uses this same lookup.
 
-Add a Commerce API product by creating a record whose `ProductName__c` is the description with the trailing currency parenthesis removed, and whose `SalesforceProductName__c` is an existing `Product2.Name`. Leave product name blank only on `Default_001`. Leave `__DEFAULT_DATACENTER__` only on `Default_002`.
+Add a Commerce API product by creating a record whose `ProductName__c` is the description before `(`, and whose `SalesforceProductName__c` is an existing `Product2.Name`. Leave product name blank only on the single default row.
 
 ---
 
@@ -205,7 +196,7 @@ Lines with `unitPrice` of 0 are skipped.
 1. Paste the Atlassian Partner Portal quote URL.
 2. Click **Fetch Quote**. The component loads the quote through the Commerce API and shows the JSON.
 3. **Preview PDF** opens the Atlassian quote PDF in a new browser tab. See [Quote and invoice PDF preview](Quote_And_Invoice_PDF_Preview.md).
-4. Click **Import fetched Quote** to map lines and show conversion results. An unknown description still has `found=true`. A Data Center description uses the Data Center marketplace default. Any other unknown description uses the Cloud marketplace default. `found=false` means the metadata matched more than one row. See [Commerce API — `PpcProductToSalesforceMapping__mdt`](#commerce-api--ppcproducttosalesforcemapping__mdt).
+4. Click **Import fetched Quote** to map lines and show conversion results. An unknown description still has `found=true` and uses the default Salesforce product. `found=false` means the metadata matched more than one row. See [Commerce API — `PpcProductToSalesforceMapping__mdt`](#commerce-api--ppcproducttosalesforcemapping__mdt).
 5. Review **Oppty Lines**, **Error Log**, and **Success Log**.
 6. Click **Import fetched Quote and create products!** `PpcQuoteConverter` creates a `PendingInvoice__c` in status **Processing**, sets `ImportedInvoiceNumber__c` to the quote number, and enqueues `ProcessOpportunityLinesQueueable` to insert the lines (up to 90 per execution). The Opportunity stays on its current stage.
 

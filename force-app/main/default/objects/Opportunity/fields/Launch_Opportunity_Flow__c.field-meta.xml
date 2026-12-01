@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Launch_Opportunity_Flow__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Checkbox checked on the opportunity via a flow launched from opportunity product to trigger automations on the opportunity from a Product Edit</description>
+    <label>Launch Opportunity Flow</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Atlassian_deal_reg_linkage__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Has the Atlassian deal reg been linked to the quote(s)?</description>
+    <inlineHelpText>Has the Atlassian deal reg been linked to the quote(s)?</inlineHelpText>
+    <label>Atlassian deal reg - Linked?</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

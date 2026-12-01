@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Checked &quot;Use Any API Auth&quot; to be able to work via IntelliJ</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Use Any API Auth</label>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>UseAnyApiAuth</name>
+    </userPermissions>
+</PermissionSet>

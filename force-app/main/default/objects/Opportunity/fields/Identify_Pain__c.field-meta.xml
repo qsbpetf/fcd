@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Identify_Pain__c</fullName>
+    <description>Implicating the Pain means you have both Identified, Indicated, and Implicated the Pain your solution solves with your customer.</description>
+    <inlineHelpText>Implicating the Pain means you have both Identified, Indicated, and Implicated the Pain your solution solves with your customer.</inlineHelpText>
+    <label>Identify Pain</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

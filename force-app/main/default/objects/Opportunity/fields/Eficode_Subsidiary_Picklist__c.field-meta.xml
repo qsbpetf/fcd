@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Eficode_Subsidiary_Picklist__c</fullName>
+    <label>Eficode Subsidiary Picklist</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>FI</fullName>
+                <default>false</default>
+                <label>Finland</label>
+            </value>
+            <value>
+                <fullName>SE</fullName>
+                <default>false</default>
+                <label>Sweden</label>
+            </value>
+            <value>
+                <fullName>DK</fullName>
+                <default>false</default>
+                <label>Denmark</label>
+            </value>
+            <value>
+                <fullName>Jodocus GmbH</fullName>
+                <default>false</default>
+                <label>Germany</label>
+            </value>
+            <value>
+                <fullName>NO</fullName>
+                <default>false</default>
+                <label>Norway</label>
+            </value>
+            <value>
+                <fullName>NL</fullName>
+                <default>false</default>
+                <label>Netherlands</label>
+            </value>
+            <value>
+                <fullName>PL</fullName>
+                <default>false</default>
+                <label>Poland</label>
+            </value>
+            <value>
+                <fullName>CH</fullName>
+                <default>false</default>
+                <label>Switzerland</label>
+            </value>
+            <value>
+                <fullName>UK</fullName>
+                <default>false</default>
+                <label>United Kingdom</label>
+            </value>
+            <value>
+                <fullName>US</fullName>
+                <default>false</default>
+                <label>United States</label>
+            </value>
+            <value>
+                <fullName>Other</fullName>
+                <default>false</default>
+                <label>Other</label>
+            </value>
+            <value>
+                <fullName>DE</fullName>
+                <default>false</default>
+                <label>Ex-Germany</label>
+            </value>
+            <value>
+                <fullName>Clearvision UK (Archival only)</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Clearvision UK (Archival only)</label>
+            </value>
+            <value>
+                <fullName>Eficode A/S</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Eficode A/S</label>
+            </value>
+            <value>
+                <fullName>Eficode AB</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Eficode AB</label>
+            </value>
+            <value>
+                <fullName>Eficode AS</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Eficode AS</label>
+            </value>
+            <value>
+                <fullName>Eficode B.V.</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Eficode B.V.</label>
+            </value>
+            <value>
+                <fullName>Eficode GmbH</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Eficode GmbH</label>
+            </value>
+            <value>
+                <fullName>Eficode Oy</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Eficode Oy</label>
+            </value>
+            <value>
+                <fullName>Eficode Switzerland AG</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Eficode Switzerland AG</label>
+            </value>
+            <value>
+                <fullName>Eficode UK Ltd</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Eficode UK Ltd</label>
+            </value>
+            <value>
+                <fullName>Eficode USA Inc</fullName>
+                <default>false</default>
+                <isActive>false</isActive>
+                <label>Eficode USA Inc</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

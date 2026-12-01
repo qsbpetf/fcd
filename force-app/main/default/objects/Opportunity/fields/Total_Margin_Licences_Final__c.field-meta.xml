@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Margin_Licences_Final__c</fullName>
+    <formula>BLANKVALUE(
+IF(
+Roll_up_Licensing_products__c &lt;&gt; 0,
+Total_Margin_Licenses__c,
+Estimate_Licensing_GP__c
+),
+0
+)
++ BLANKVALUE(Deal_Reg_Rebate_Value_Currency__c, 0)
++ BLANKVALUE(Atlassian_PVR_Rebate_Currency__c, 0)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total Margin - Licences</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

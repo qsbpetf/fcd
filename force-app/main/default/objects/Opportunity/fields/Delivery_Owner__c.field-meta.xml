@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Delivery_Owner__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>MANDATORY: Enter the name of your Eficode colleague who will be the Delivery Manager for this engagement.</inlineHelpText>
+    <label>Delivery Manager</label>
+    <lookupFilter>
+        <active>true</active>
+        <errorMessage>You can use only Eficode Account&apos;s Contacts.</errorMessage>
+        <filterItems>
+            <field>Contact.Account.Name</field>
+            <operation>contains</operation>
+            <value>Eficode</value>
+        </filterItems>
+        <filterItems>
+            <field>$User.X18_digit_ID__c</field>
+            <operation>notEqual</operation>
+            <value>0051n000006STdSAAW</value>
+        </filterItems>
+        <isOptional>false</isOptional>
+    </lookupFilter>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Opportunities (Delivery Owner)</relationshipLabel>
+    <relationshipName>Opportunities7</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

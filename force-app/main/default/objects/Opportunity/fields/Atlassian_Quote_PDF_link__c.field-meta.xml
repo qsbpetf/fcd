@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Atlassian_Quote_PDF_link__c</fullName>
+    <description>This is the required link to the PDF quote on my.atlassian.com</description>
+    <inlineHelpText>This is the required link to the PDF quote on my.atlassian.com</inlineHelpText>
+    <label>Atlassian Quote PDF link</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Url</type>
+</CustomField>

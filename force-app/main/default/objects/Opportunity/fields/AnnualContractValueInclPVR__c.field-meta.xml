@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>AnnualContractValueInclPVR__c</fullName>
+    <description>Calculates the Annual Contract Value (ACV) including the annualized Atlassian PVR Rebate.</description>
+    <formula>Annual_Contract_Value__c
++
+IF(
+  OR(
+    ISBLANK(Atlassian_PVR_Rebate_Currency__c),
+    ISBLANK(License_Term_Start__c),
+    ISBLANK(License_Term_End__c),
+    License_Term_End__c &lt;= License_Term_Start__c
+  ),
+  0,
+  IF(
+    License_Term_End__c - License_Term_Start__c &lt;= 365,
+    Atlassian_PVR_Rebate_Currency__c,
+    Atlassian_PVR_Rebate_Currency__c /
+      (License_Term_End__c - License_Term_Start__c) * 365
+  )
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Annual Contract Value (ACV) including annualized Atlassian PVR Rebate. The rebate is annualized for license terms longer than 365 days. If the rebate or license term is missing or invalid, only the calculated ACV is returned.</inlineHelpText>
+    <label>Annual Contract Value Incl PVR</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Currency</type>
+</CustomField>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Annual_Contract_Value__c</fullName>
+    <description>Calculated as (Total List Price Incl. Discount − Total Buy Price Incl. Discount). If the subscription term exceeds 365 days, the margin is annualized using the subscription duration. Returns 0 if the subscription dates are blank or invalid.</description>
+    <inlineHelpText>Annualized margin value. Contracts up to 365 days use the full margin; longer contracts are annualized based on the subscription duration. Returns 0 if subscription dates are missing or invalid.</inlineHelpText>
+    <label>Annual Contract Value</label>
+    <summarizedField>OpportunityLineItem.Annual_Contract_Value__c</summarizedField>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

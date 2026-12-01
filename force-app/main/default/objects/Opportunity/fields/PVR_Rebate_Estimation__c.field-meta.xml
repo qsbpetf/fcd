@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PVR_Rebate_Estimation__c</fullName>
+    <description>10% of the Sum of Qualifying Cloud</description>
+    <externalId>false</externalId>
+    <formula>MIN(Sum_of_Qualifying_Cloud__c * 0.10, 100000)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>PVR Rebate Estimation (USD)</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>2</scale>
+    <trackHistory>false</trackHistory>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

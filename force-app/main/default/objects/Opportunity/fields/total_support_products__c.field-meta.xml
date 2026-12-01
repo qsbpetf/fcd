@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>total_support_products__c</fullName>
+    <label>Total Support Products</label>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Product_Familly__c</field>
+        <operation>contains</operation>
+        <value>Total Support</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

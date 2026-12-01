@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Competition__c</fullName>
+    <description>The Competition is any person, vendor, or initiative competing for the same funds or resources you are.</description>
+    <inlineHelpText>The Competition is any person, vendor, or initiative competing for the same funds or resources you are.</inlineHelpText>
+    <label>Competition</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

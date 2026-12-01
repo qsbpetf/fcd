@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customSettingsType>Hierarchy</customSettingsType>
+    <description>Stores the user IDs of the regional Account pool users (CE, Scandinavia, Anglo). Used by validation rule Account_Owner_Change_Rules</description>
+    <enableFeeds>false</enableFeeds>
+    <label>Account Pool Settings</label>
+    <visibility>Public</visibility>
+</CustomObject>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Billing_Arrangement__c</fullName>
+    <label>Billing Arrangement</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Normal- All Upfront</fullName>
+                <default>false</default>
+                <label>Normal- All Upfront</label>
+            </value>
+            <value>
+                <fullName>Monthly Billing</fullName>
+                <default>false</default>
+                <label>Monthly Billing</label>
+            </value>
+            <value>
+                <fullName>Quarterly Billing</fullName>
+                <default>false</default>
+                <label>Quarterly Billing</label>
+            </value>
+            <value>
+                <fullName>Annual Billing</fullName>
+                <default>false</default>
+                <label>Annual Billing</label>
+            </value>
+            <value>
+                <fullName>Something Else</fullName>
+                <default>false</default>
+                <label>Something Else</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -12,7 +12,6 @@
     <columns>LEAD.COUNTRY_CODE</columns>
     <columns>LEAD.LEAD_SOURCE</columns>
     <columns>Lead_Type__c</columns>
-    <columns>P_L_Type__c</columns>
     <columns>Early_Stage_Score__c</columns>
     <columns>CORE.USERS.FIRST_NAME</columns>
     <filterScope>Everything</filterScope>

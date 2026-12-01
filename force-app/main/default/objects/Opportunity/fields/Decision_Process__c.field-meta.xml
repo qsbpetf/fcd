@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Decision_Process__c</fullName>
+    <description>The Decision Process is the series of steps that the buyer will follow to make a decision as to whether they will buy your solution.</description>
+    <inlineHelpText>The Decision Process is the series of steps that the buyer will follow to make a decision as to whether they will buy your solution.</inlineHelpText>
+    <label>Decision Process</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

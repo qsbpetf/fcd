@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>First_Order_Date__c</fullName>
+    <formula>Account.First_Order_Date_Final__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>This is the first order date from this account. Sales of licenses within 9 months of this date are treated as &quot;net new&quot; and therefore receive T3 attainment.</inlineHelpText>
+    <label>First Order Date</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

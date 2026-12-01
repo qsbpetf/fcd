@@ -10,7 +10,6 @@
     <columns>LEAD.PHONE</columns>
     <columns>LEAD.EMAIL</columns>
     <columns>LEAD.LEAD_SOURCE</columns>
-    <columns>P_L_Type__c</columns>
     <columns>Early_Stage_Score__c</columns>
     <columns>CORE.USERS.FIRST_NAME</columns>
     <filterScope>Everything</filterScope>

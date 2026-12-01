@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>LicenseRenewalandGrowthManager__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Based on the License team&apos;s request, the CSM field has been removed from the page layout and replaced with the LRGM field.</description>
+    <inlineHelpText>License Renewal and Growth Manager working on this opportunity</inlineHelpText>
+    <label>LRGM</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Opportunities8</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

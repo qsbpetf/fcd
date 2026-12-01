@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CRM_Migration__c</fullName>
+    <label>CRM Migration</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Hubspot 02/2024</fullName>
+                <default>false</default>
+                <label>Hubspot 02/2024</label>
+            </value>
+            <value>
+                <fullName>Hubspot 06/2024</fullName>
+                <default>false</default>
+                <label>Hubspot 06/2024</label>
+            </value>
+            <value>
+                <fullName>Jodocus 07/2024</fullName>
+                <default>false</default>
+                <label>Jodocus 07/2024</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

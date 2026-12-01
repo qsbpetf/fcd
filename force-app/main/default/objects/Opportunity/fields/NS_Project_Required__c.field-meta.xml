@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NS_Project_Required__c</fullName>
+    <description>Formula. Checked when the Opportunity has Consulting or Managed Services amount (Total_Amount_Consulting__c or Total_Amount_MS__c &gt; 0). Used by the Celigo Project flow and Opp lines flow to decide if a NetSuite Project is needed. If the roll-up amount fields change, update this formula only; Celigo does not need changes. Mixed Opp project</description>
+    <formula>Total_Amount_Consulting__c &gt; 0 || Total_Amount_MS__c &gt; 0</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <inlineHelpText>Checked automatically when the Opportunity has consulting or managed services products. These lines are sent to NetSuite as a Project.</inlineHelpText>
+    <label>NS Project Required</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

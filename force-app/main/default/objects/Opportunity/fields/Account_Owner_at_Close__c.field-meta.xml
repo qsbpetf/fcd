@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Account_Owner_at_Close__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>Snapshot of the Account Owner at the moment the opportunity reaches Order or Closed won – awaiting approval. Set automatically by the flow “Opportunity – Before Save – Set Account Owner at Close” and written once only; a validation rule blocks later changes unless the user has the Account Owner at Close Override custom permission. Used for attainment reporting so that later Account ownership changes do not move credit for closed deals. Historical closed-won opportunities were backfilled from Account Owner field history; where history was not available, the Account owner at backfill time was used. Part of the account ownership redesign</description>
+    <inlineHelpText>The Account Owner at the time this opportunity moved to Order or Closed won – awaiting approval. Filled in automatically and cannot be changed afterwards, so the deal stays credited to this person even if the account changes owner later. Contact RevOps if you believe the value is wrong.</inlineHelpText>
+    <label>Account Owner at Close</label>
+    <referenceTo>User</referenceTo>
+    <relationshipName>Opportunities9</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>specific users must see the names of all profiles, we recommend that you assign them the View All Profiles permission using a permission set.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>View All Profile Permission</label>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ViewAllProfiles</name>
+    </userPermissions>
+</PermissionSet>

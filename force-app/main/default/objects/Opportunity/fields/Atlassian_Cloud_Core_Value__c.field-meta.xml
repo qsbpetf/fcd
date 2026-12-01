@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Atlassian_Cloud_Core_Value__c</fullName>
+    <label>Atlassian Cloud Core Value USD</label>
+    <summarizedField>OpportunityLineItem.Total_Buy_Price_in_USD_NEW__c</summarizedField>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Product_Familly__c</field>
+        <operation>equals</operation>
+        <value>LIC: Atlassian: Cloud: Core</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

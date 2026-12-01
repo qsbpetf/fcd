@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Consultant_s_Allocated__c</fullName>
+    <description>https://ceili.atlassian.net/browse/EF-131</description>
+    <inlineHelpText>MANDATORY FOR CONSULTING: Enter details of the consultant(s) allocated, their work type, their hours, their rates.</inlineHelpText>
+    <label>Consultant(s) Allocated</label>
+    <length>1000</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>3</visibleLines>
+</CustomField>

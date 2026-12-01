@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Sent_to_NetSuite_Project__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Checked by the Celigo Project flow when the Project is created in NetSuite (or the extension project is found). The Project flow only picks up Opps where this is unchecked, and the Opp lines flow waits for it to be checked. Uncheck to re-send. Mixed Opp project</description>
+    <inlineHelpText>Checked automatically when the Project has been created in NetSuite. Finance can uncheck it to send the Project again.</inlineHelpText>
+    <label>Sent to NetSuite (Project)</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

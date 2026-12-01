@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MSA_Close_Override__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Check this box to close a hosting/support opp when the account is not marked as having a signed MSA in place. ONLY TO BE USED IN EXCEPTIONAL CIRCUMSTANCES- i.e. approved by Legal.</description>
+    <inlineHelpText>Check this box to close a hosting/support opp when the account is not marked as having a signed MSA in place. ONLY TO BE USED IN EXCEPTIONAL CIRCUMSTANCES- i.e. approved by Legal.</inlineHelpText>
+    <label>MSA Close Override</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

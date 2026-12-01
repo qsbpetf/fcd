@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Margin_Error__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(
+OR(Total_Margin_Declarative__c - Total_Margin_Licenses__c - Total_Margin_Services__c &lt; -1 , Total_Margin_Declarative__c - Total_Margin_Licenses__c - Total_Margin_Services__c &gt; 1) ,
+
+ &quot;Yes&quot;, &quot;No&quot; )</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Margin Error</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

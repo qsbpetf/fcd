@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>T1_Opp_Error__c</fullName>
+    <formula>(
+
+(
+(CloseDate &lt;  DATE(2025,07,01))
+ &amp;&amp;  
+
+(CloseDate &lt;  Account.T1_Start_Date__c  &amp;&amp;  TEXT(T1_Opp__c) = &quot;Yes&quot; ) 
+ || 
+(CloseDate  &gt;=  Account.T1_Start_Date__c  &amp;&amp;  TEXT(T1_Opp__c) &lt;&gt; &quot;Yes&quot; )
+) 
+
+
+ || 
+(CloseDate  &gt;=   DATE(2025,07,01)  &amp;&amp; TEXT(T1_Opp__c) &lt;&gt; &quot;Yes&quot; )
+
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>T1 Opp Error</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

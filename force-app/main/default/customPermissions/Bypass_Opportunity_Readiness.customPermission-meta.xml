@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomPermission xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Skips the NetSuite project field check on Opportunity stage changes. For integration users only. Does not affect any validation rule or the AutomationSettings switch.</description>
+    <isLicensed>false</isLicensed>
+    <label>Bypass Opportunity Readiness</label>
+</CustomPermission>

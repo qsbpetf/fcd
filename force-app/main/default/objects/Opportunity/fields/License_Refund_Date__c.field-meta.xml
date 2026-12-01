@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>License_Refund_Date__c</fullName>
+    <description>Enter the date the license costs were successfully refunded to Clearvision, and attach confirmation.</description>
+    <inlineHelpText>Enter the date the license costs were successfully refunded to Clearvision, and attach confirmation.</inlineHelpText>
+    <label>License Refund Date</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

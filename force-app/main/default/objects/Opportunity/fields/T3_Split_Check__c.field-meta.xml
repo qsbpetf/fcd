@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>T3_Split_Check__c</fullName>
+    <formula>IF(  Total_Amount_T3__c &gt; 0 &amp;&amp;
+NOT(ISBLANK(Split_Owners_T3__c)) &amp;&amp;
+CONTAINS(Split_Owners_T3__c, Opportunity_Owner_Name__c) &amp;&amp;
+CONTAINS(Split_Owners_T3__c,  Account_Owner_Name__c ) , TRUE , FALSE)
+
+ || 
+
+
+IF( 
+NOT(Total_Amount_T3__c &gt; 0) &amp;&amp;
+NOT(T3_Split_Amount__c &gt; 0) , TRUE , FALSE)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>T3 Split Check</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

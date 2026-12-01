@@ -11,7 +11,6 @@
     <columns>CV_Subsidiary__c</columns>
     <columns>LEAD.STATUS</columns>
     <columns>What_challenge_do_you_want_to_solve__c</columns>
-    <columns>What_is_your_role_in_the_company__c</columns>
     <columns>Most_support_needed_with_solution_vendor__c</columns>
     <columns>LEAD.LEAD_SOURCE</columns>
     <columns>Contact_Source_Description__c</columns>
@@ -38,10 +37,6 @@
     </filters>
     <filters>
         <field>What_challenge_do_you_want_to_solve__c</field>
-        <operation>notContain</operation>
-    </filters>
-    <filters>
-        <field>What_is_your_role_in_the_company__c</field>
         <operation>notContain</operation>
     </filters>
     <filters>

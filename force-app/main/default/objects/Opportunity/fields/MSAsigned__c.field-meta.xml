@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MSAsigned__c</fullName>
+    <description>Do you have an MSA in place for this customer?</description>
+    <inlineHelpText>Do you have an MSA in place for this customer?</inlineHelpText>
+    <label>MSA (signed?)</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Customer MSA under review</fullName>
+                <default>false</default>
+                <label>Customer MSA under review</label>
+            </value>
+            <value>
+                <fullName>CV MSA sent to customer</fullName>
+                <default>false</default>
+                <label>CV MSA sent to customer</label>
+            </value>
+            <value>
+                <fullName>NO MSA but customer PO to be issued</fullName>
+                <default>false</default>
+                <label>NO MSA but customer PO to be issued</label>
+            </value>
+            <value>
+                <fullName>SOW with terms</fullName>
+                <default>false</default>
+                <label>SOW with terms</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>4</visibleLines>
+</CustomField>

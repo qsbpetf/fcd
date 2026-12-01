@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Stage_Won_At__c</fullName>
+    <description>ROS-187. Stage the opportunity was in right before it first moved to Closed won - awaiting approval (or directly to Order). Set by the flow Opportunity - Stage Date Stamps.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The stage this opportunity was in when it was won.</inlineHelpText>
+    <label>Stage Won At</label>
+    <length>80</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

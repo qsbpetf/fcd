@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>NetSuite_Project_Record_IO__c</fullName>
+    <description>Link to the NetSuite Project, written back by the Celigo Project flow. Previously the project link was stored in NetSuite Record (IO), which now holds only the Sales Order link, so mixed Opps can have both links. Mixed Opp project</description>
+    <inlineHelpText>Link to the Project in NetSuite. Filled automatically by the integration.</inlineHelpText>
+    <label>NetSuite Project Record (IO)</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Url</type>
+</CustomField>

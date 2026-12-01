@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Read access to Opportunity.Furthest_Stage_Reached__c for the Funnel Report Pack reports and dashboard.</description>
+    <fieldPermissions>
+        <editable>false</editable>
+        <field>Opportunity.Furthest_Stage_Reached__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Funnel Report Pack Access</label>
+</PermissionSet>

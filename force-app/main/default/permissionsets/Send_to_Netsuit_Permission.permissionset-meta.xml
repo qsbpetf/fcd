@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This permission provides to edit &quot;Send to Nersuit field in the Opportunity Object&quot;</description>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Opportunity.Sent_to_Netsuite__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Send to Netsuit Permission</label>
+</PermissionSet>

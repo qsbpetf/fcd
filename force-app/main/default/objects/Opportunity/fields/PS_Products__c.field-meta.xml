@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PS_Products__c</fullName>
+    <label>PS Products</label>
+    <summaryFilterItems>
+        <field>OpportunityLineItem.Product_Familly__c</field>
+        <operation>equals</operation>
+        <value>CON: Consulting,CON: Project Management, CON: Training</value>
+    </summaryFilterItems>
+    <summaryForeignKey>OpportunityLineItem.OpportunityId</summaryForeignKey>
+    <summaryOperation>count</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

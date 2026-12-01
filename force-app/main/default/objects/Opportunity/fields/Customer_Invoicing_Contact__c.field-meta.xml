@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Customer_Invoicing_Contact__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <inlineHelpText>MANDATORY: Select the contact for this customer who will approve the invoice. This is NOT the same as the finance invoice contact, which is typically not a human. If the contact does not exist in Salesforce, you must first create them.</inlineHelpText>
+    <label>Customer Invoicing Contact</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Opportunities (Customer Invoicing Contact)</relationshipLabel>
+    <relationshipName>Opportunities8</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

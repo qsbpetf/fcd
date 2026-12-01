@@ -11,6 +11,7 @@
     <columns>LastFailure__c</columns>
     <columns>ConsecutiveFailures__c</columns>
     <columns>ResponseTimeMs__c</columns>
+    <columns>ErrorMessage__c</columns>
     <filterScope>Everything</filterScope>
     <label>All</label>
 </ListView>

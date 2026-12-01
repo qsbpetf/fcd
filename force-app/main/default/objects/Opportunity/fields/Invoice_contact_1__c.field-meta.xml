@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Invoice_contact_1__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <description>This field CANNOT be amended on an opp. It is automatically filled by the &quot;main invoice contact&quot; on the account, which must be amended to change this contact. For any contact OTHER than accounts payable, please use the contact 2 and 3 fields.</description>
+    <inlineHelpText>This field CANNOT be amended on an opp. It is automatically filled by the &quot;main invoice contact&quot; on the account, which must be amended to change this contact. For any contact OTHER than accounts payable, please use the contact 2 and 3 fields.</inlineHelpText>
+    <label>Invoice contact 1</label>
+    <referenceTo>Contact</referenceTo>
+    <relationshipLabel>Opportunities</relationshipLabel>
+    <relationshipName>Opportunities</relationshipName>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Lookup</type>
+</CustomField>

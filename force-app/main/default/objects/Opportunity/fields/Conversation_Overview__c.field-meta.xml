@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Conversation_Overview__c</fullName>
+    <description>What is happening with your opp now.. please date your update so this fields reads from the top (newest update) to bottom (oldest update) 
+1st sept 2018 - This opp is currently with procurement. Legal need to sign off msa. then PO is on route</description>
+    <label>Notes</label>
+    <length>32768</length>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>5</visibleLines>
+</CustomField>

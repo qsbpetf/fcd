@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Purchase_on_PO__c</fullName>
+    <formula>OR(
+    Account_Purchasing_Status__c = &quot;Purchase on PO&quot;,
+    Account_Purchasing_Status__c = &quot;Purchase Immediately&quot;
+)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Purchase on PO</label>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

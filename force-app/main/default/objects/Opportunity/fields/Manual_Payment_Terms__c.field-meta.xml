@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Manual_Payment_Terms__c</fullName>
+    <defaultValue>false</defaultValue>
+    <inlineHelpText>Users can check this box if you need to manually override the payment terms on this opportunity as a one-off. For permanent payment terms changes, please change the fields on the Account under the Finance tab.</inlineHelpText>
+    <label>Manual Payment Terms</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

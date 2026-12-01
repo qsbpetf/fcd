@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Date_Last_Offer_Sent__c</fullName>
+    <description>//Ceili/Janne P/04.03.2024/ https://ceili.atlassian.net/browse/EF-214</description>
+    <label>Date Last Offer Sent</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Date</type>
+</CustomField>

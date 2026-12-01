@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Finance_Review_Status__c</fullName>
+    <label>Finance Review Status</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Contracting</fullName>
+                <default>false</default>
+                <label>Contracting</label>
+            </value>
+            <value>
+                <fullName>Awaiting sales form completion</fullName>
+                <default>true</default>
+                <label>Awaiting sales form completion</label>
+            </value>
+            <value>
+                <fullName>Awaiting finance team review</fullName>
+                <default>false</default>
+                <label>Awaiting finance team review</label>
+            </value>
+            <value>
+                <fullName>Querying with salesperson</fullName>
+                <default>false</default>
+                <label>Querying with salesperson</label>
+            </value>
+            <value>
+                <fullName>Blocked or on hold</fullName>
+                <default>false</default>
+                <label>Blocked or on hold</label>
+            </value>
+            <value>
+                <fullName>Sent to Netsuite</fullName>
+                <default>false</default>
+                <label>Sent to Netsuite</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

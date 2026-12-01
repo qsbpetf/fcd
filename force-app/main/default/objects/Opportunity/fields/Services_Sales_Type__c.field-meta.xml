@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Services_Sales_Type__c</fullName>
+    <label>Services Sales Type</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Service on Eficode paper</fullName>
+                <default>false</default>
+                <label>Service on Eficode paper</label>
+            </value>
+            <value>
+                <fullName>Eficode as sub-contractor to partner</fullName>
+                <default>false</default>
+                <label>Eficode as sub-contractor to partner</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Contract_Drive_Folder_url__c</fullName>
+    <inlineHelpText>MANDATORY: Enter a link to the file containing the legal documents for this engagement.</inlineHelpText>
+    <label>Contract Zefort Folder</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Url</type>
+</CustomField>
